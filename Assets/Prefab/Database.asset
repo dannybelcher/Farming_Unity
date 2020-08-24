@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573e9748875a7bb458e9b588519ef0e5, type: 3}
+  m_Name: Database
+  m_EditorClassIdentifier: 
+  m_ItemCategories:
+  - {fileID: 11400000, guid: a900a2d033173ad44828b0bcf55a20cb, type: 2}
+  - {fileID: 11400000, guid: c04c60620f1a5d2479cc014da321fc36, type: 2}
+  - {fileID: 11400000, guid: bfa6998ae73b10447af9785e50e150fd, type: 2}
+  - {fileID: 11400000, guid: 0fd5b43bc300b964fa4364313e929155, type: 2}
+  - {fileID: 11400000, guid: 2ca825f13c5ecf744973b049b8e24149, type: 2}
+  - {fileID: 11400000, guid: 562a2ab31b39605409dba3c4bb474c3d, type: 2}
+  - {fileID: 11400000, guid: 22d6dcdd8e29a5b4987a28e2981acb21, type: 2}
+  - {fileID: 11400000, guid: af709a2c720e59949a5398cba38d76ac, type: 2}
+  - {fileID: 11400000, guid: dc08ea2076ab0da4296254284e4a2d17, type: 2}
+  - {fileID: 11400000, guid: f3dd971f03c17d14fa88fef8c52a2a08, type: 2}
+  - {fileID: 11400000, guid: 45c2e8782bee3c349a44c978802c5f62, type: 2}
+  - {fileID: 11400000, guid: 13976259e04ab2445b526cef37f694f9, type: 2}
+  - {fileID: 11400000, guid: df4f0fa87ec8ec1418f941460256de96, type: 2}
+  - {fileID: 11400000, guid: 8ac5f0b0f441d5f42b3811c47aadb181, type: 2}
+  - {fileID: 11400000, guid: 2a82ee6b466138549b3c8762698f8a8f, type: 2}
+  - {fileID: 11400000, guid: 1062918759b9102408996588ab9bad1e, type: 2}
+  - {fileID: 11400000, guid: cbebaef0a79771847ac96adbbd86c0e0, type: 2}
+  - {fileID: 11400000, guid: 02773520221ed63478705373e30352f3, type: 2}
+  - {fileID: 11400000, guid: e7a9fc4ccabd7ed47b4961d87405a3ab, type: 2}
+  - {fileID: 11400000, guid: a2e98d6bc423cfd498609a0fe0c16869, type: 2}
+  - {fileID: 11400000, guid: 834ae4758c191c443b69abf703fdd595, type: 2}
+  - {fileID: 11400000, guid: 254f670d711d8054c83e81d0dacdf2d4, type: 2}
+  - {fileID: 11400000, guid: 8c2029e6c4934814a9314a2ddd365d60, type: 2}
+  - {fileID: 11400000, guid: 676569a68f4569c46bb3aecd58e0bc0a, type: 2}
+  - {fileID: 11400000, guid: 411119d59170d0445967dc7a71b2ae8c, type: 2}
+  - {fileID: 11400000, guid: d0e57aaae34c0cd4f80ff7fa57e120bd, type: 2}
+  - {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
+  m_ItemDefinitions:
+  - {fileID: 11400000, guid: 5a8f96a8f286643408b946fe752bf54d, type: 2}
+  - {fileID: 11400000, guid: c264f44cc0c8fe440ba8b7e588cc99d7, type: 2}
+  - {fileID: 11400000, guid: e47303316b77912499405d36edb0f18a, type: 2}
+  - {fileID: 11400000, guid: 6e158198a864cfd4ab8c503a78cbe209, type: 2}
+  m_Currencies:
+  - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
+  m_CraftingRecipes:
+  - {fileID: 11400000, guid: 0755e18fe3130e14c84f297dc10b4caf, type: 2}
+  - {fileID: 11400000, guid: e23bf55e54874cd43bc57057046df773, type: 2}
+  - {fileID: 11400000, guid: 38398c03d3e712c4cb9df6341da9f42c, type: 2}
+  - {fileID: 11400000, guid: 7de042a79e80cb643a9c5ae228352bad, type: 2}
+  - {fileID: 11400000, guid: 4c226e43449dba24db3890cbacd07658, type: 2}
+  - {fileID: 11400000, guid: 13c56bd3fa9575342bbe41ba5c2ea7e5, type: 2}
+  - {fileID: 11400000, guid: 5edec7a7a01d714418a8bd70d6d83935, type: 2}
+  - {fileID: 11400000, guid: dba95d664e4cd0049a345e6433ac36bc, type: 2}
+  m_CraftingCategories:
+  - {fileID: 11400000, guid: cc26caf2f27eea7468393d19d008eb2b, type: 2}
+  - {fileID: 11400000, guid: 5ed79e44ead63964881bbd6b8367228d, type: 2}
+  - {fileID: 11400000, guid: 117da04631456eb49a4e9464efa3c89d, type: 2}
+  - {fileID: 11400000, guid: a0f39a031cf94b041ab6a4420e75d08e, type: 2}
