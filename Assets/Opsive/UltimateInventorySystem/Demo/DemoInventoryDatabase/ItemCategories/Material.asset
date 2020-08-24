@@ -33,16 +33,10 @@ MonoBehaviour:
   m_ElementsData:
     m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemDefinition,
       Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-    m_ValueHashes: 4c1e4f8ec233006407c1b58994c2b589e1ccb5896eceb589fbcfb58948c9b589
-    m_ValuePositions: 0000000004000000080000000c0000001000000014000000180000001c000000
-    m_Values: 0600000006000000000000000100000002000000030000000400000005000000
-    m_UnityObjects:
-    - {fileID: 11400000, guid: ec5af14f29110754eacd3ff5d37adce6, type: 2}
-    - {fileID: 11400000, guid: 0ddb113de7345d6449694ec6f3e51f8e, type: 2}
-    - {fileID: 11400000, guid: 43d84b29e47f66c46a01e75c6ebf10d2, type: 2}
-    - {fileID: 11400000, guid: aa0b8ef5d6f1b174586e39f9a4b54945, type: 2}
-    - {fileID: 11400000, guid: b368cd2d88a9f5e46949d1a6da5ff487, type: 2}
-    - {fileID: 11400000, guid: 8f786aa6a6b66ed46bd55d782d37ee8a, type: 2}
+    m_ValueHashes: 4c1e4f8ec2330064
+    m_ValuePositions: 0000000004000000
+    m_Values: 0000000000000000
+    m_UnityObjects: []
     m_Version: 3.1
   m_IsAbstract: 0
   m_Color: {r: 0.5166907, g: 0.35686275, b: 0.5372549, a: 1}
@@ -84,10 +78,11 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
-      m_Values: 5072696365010000000007771df1
-      m_UnityObjects: []
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79ef550e43ba1bfe96bea49dfe97c5ef5ab
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000120000001200000016000000160000001a000000
+      m_Values: 5072696365010000000007771df100000000010000000000000000000000
+      m_UnityObjects:
+      - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
       m_Version: 3.1
   m_RequiredItemAttributes:
     m_AttributeCollectionData: []

@@ -71,16 +71,22 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject[],
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a5d867a59a15814c6
-      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d000000
-      m_Values: 506c616e7447726f7774684379636c650100000000d99b5a030000000000000000
-      m_UnityObjects: []
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a5d867a597d99d0efe8a7d0ef5ba4d0efa15814c6c5ebe1b438ece1b4abeee1b4
+      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d0000002100000025000000290000002d0000003100000035000000
+      m_Values: 506c616e7447726f7774684379636c650101000000d99b5a030300000000000000010000000200000003000000030000000400000005000000
+      m_UnityObjects:
+      - {fileID: 1347292578903898, guid: 53e5ab917382c9749a58810d6e170537, type: 3}
+      - {fileID: 1640550028191666, guid: 5a7f5d66e03803f48ab0fc24d088724d, type: 3}
+      - {fileID: 1819358590325638, guid: e48b8d820d122d64484926ce5e8f6e8c, type: 3}
+      - {fileID: 1347292578903898, guid: 53e5ab917382c9749a58810d6e170537, type: 3}
+      - {fileID: 1640550028191666, guid: 5a7f5d66e03803f48ab0fc24d088724d, type: 3}
+      - {fileID: 1819358590325638, guid: e48b8d820d122d64484926ce5e8f6e8c, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79ef550e43ba1bfe96bea49dfe97c5ef5ab
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000000e000000120000001200000016000000
-      m_Values: 507269636501000000008855a66c010000000000000000000000
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79ef550e43ba1bfe96bea49dfe97c5ef5ab
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000120000001200000016000000160000001a000000
+      m_Values: 507269636501000000008855a66c00000000010000000000000000000000
       m_UnityObjects:
       - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
       m_Version: 3.1
@@ -93,9 +99,9 @@ MonoBehaviour:
       m_AttributeCollectionData:
       - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Core.DataStructures.ItemAmounts,
           Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-        m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a6a0d9940aedf32ad8165a285
-        m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000000e000000
-        m_Values: 536c6f7473010000000076e59f4e00000000
+        m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a6a0d994035481f3faedf32ad8165a285
+        m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000001200000012000000
+        m_Values: 536c6f7473010000000076e59f4e0000000000000000
         m_UnityObjects: []
         m_Version: 3.1
   m_EditorIcon: {fileID: 0}
