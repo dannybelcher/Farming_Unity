@@ -29,8 +29,10 @@ MonoBehaviour:
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4aaf0255e0f3d4ee4c
       m_ValuePositions: 0000000004000000050000000500000009000000090000000d00000011000000
-      m_Values: 49636f6e010000000060a12b5cffffffffffffffff
-      m_UnityObjects: []
+      m_Values: 49636f6e010100000060a12b5c0000000001000000
+      m_UnityObjects:
+      - {fileID: 2011003698090158011, guid: 12ab13dfdcd42254db7df2308b7102b1, type: 3}
+      - {fileID: 2011003698090158011, guid: 12ab13dfdcd42254db7df2308b7102b1, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]

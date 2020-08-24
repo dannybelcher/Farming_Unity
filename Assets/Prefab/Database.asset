@@ -44,6 +44,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c264f44cc0c8fe440ba8b7e588cc99d7, type: 2}
   - {fileID: 11400000, guid: e47303316b77912499405d36edb0f18a, type: 2}
   - {fileID: 11400000, guid: 6e158198a864cfd4ab8c503a78cbe209, type: 2}
+  - {fileID: 11400000, guid: 98678338a878f6240a0716cf80bd167c, type: 2}
   m_Currencies:
   - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
   m_CraftingRecipes:

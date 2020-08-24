@@ -83,10 +83,11 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
-      m_Values: 5072696365010000000007771df1
-      m_UnityObjects: []
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79ef550e43ba1bfe96bea49dfe97c5ef5ab
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000120000001200000016000000160000001a000000
+      m_Values: 5072696365010000000007771df100000000010000000000000000000000
+      m_UnityObjects:
+      - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
       m_Version: 3.1
   m_DefaultItem:
     m_ID: 2814085242

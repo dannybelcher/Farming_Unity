@@ -1,8 +1,11 @@
 fileFormatVersion: 2
-guid: c2701a9ea6217ea42a694d8410b2e45e
+guid: 98678338a878f6240a0716cf80bd167c
+labels:
+- Database
+- Seeds
 NativeFormatImporter:
   externalObjects: {}
-  mainObjectFileID: 11400000
+  mainObjectFileID: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

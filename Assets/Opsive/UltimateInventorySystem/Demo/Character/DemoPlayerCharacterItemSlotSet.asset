@@ -14,14 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemSlots:
   - m_Name: Right Hand
-    m_Category: {fileID: 11400000, guid: af709a2c720e59949a5398cba38d76ac, type: 2}
-    m_SizeLimit: 1
+    m_Category: {fileID: 11400000, guid: 254f670d711d8054c83e81d0dacdf2d4, type: 2}
   - m_Name: Head
     m_Category: {fileID: 11400000, guid: df4f0fa87ec8ec1418f941460256de96, type: 2}
-    m_SizeLimit: 1
   - m_Name: Chest
     m_Category: {fileID: 11400000, guid: 8ac5f0b0f441d5f42b3811c47aadb181, type: 2}
-    m_SizeLimit: 1
   - m_Name: Legs
     m_Category: {fileID: 11400000, guid: 2a82ee6b466138549b3c8762698f8a8f, type: 2}
-    m_SizeLimit: 1

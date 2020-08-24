@@ -35,6 +35,13 @@ public class Soil : MonoBehaviour
         this.gameObject.GetComponent<Renderer>().material = defaultMat;
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
     }
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.G))
+        {
+            GrowSoil();
+        }
+    }
     public void TillSoil()
     {
         if (!isTilled)
@@ -51,7 +58,7 @@ public class Soil : MonoBehaviour
             currentGrowthIndex = 0;
 
             this.plantGrowthCycle = farmer.plantGrowthCycle;
-            currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot);
+            currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
 
             hasPlant = true;
         }
@@ -60,6 +67,45 @@ public class Soil : MonoBehaviour
     {
         isWatered = true;
         this.gameObject.GetComponent<Renderer>().material = wateredMat;
+    }
+    public void GrowSoil()
+    {
+        if (!isDone)
+        {
+            CheckForDone();
+        }
+
+        if (hasPlant && isWatered && !isDone)
+        {
+            Destroy(currentPlant);
+            currentPlant = Instantiate(getNextPlant(), plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
+        }
+
+        isWatered = false;
+
+        if(isTilled)
+            gameObject.GetComponent<Renderer>().material = tilledMat;
+        else
+            gameObject.GetComponent<Renderer>().material = defaultMat;
+
+    }
+    public GameObject getNextPlant()
+    {
+        if (!isDone)
+        {
+            currentGrowthIndex++;
+        }
+        return plantGrowthCycle[currentGrowthIndex];
+    }
+    public void CheckForDone()
+    {
+        if (hasPlant)
+        {
+            if ((currentGrowthIndex + 1) == plantGrowthCycle.Length)
+            {
+                isDone = true;
+            }
+        }
     }
     private void OnMouseOver()
     {

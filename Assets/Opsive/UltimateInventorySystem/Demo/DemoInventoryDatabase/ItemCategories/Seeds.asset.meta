@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 48404f8843544c44cbdae0504f985eeb
+guid: 2d5421d9e23e8bd45aa4189b52d69208
 labels:
 - DemoInventoryDatabase
 NativeFormatImporter:
   externalObjects: {}
-  mainObjectFileID: 11400000
+  mainObjectFileID: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
