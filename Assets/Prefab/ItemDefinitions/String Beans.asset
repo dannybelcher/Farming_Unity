@@ -16,12 +16,13 @@ MonoBehaviour:
   m_Category: {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
   m_Parent: {fileID: 0}
   m_ChildrenData:
-    m_ObjectType: 
-    m_ValueHashes: 
-    m_ValuePositions: 
-    m_Values: 
+    m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemDefinition,
+      Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+    m_ValueHashes: 4c1e4f8ec2330064
+    m_ValuePositions: 0000000004000000
+    m_Values: 0000000000000000
     m_UnityObjects: []
-    m_Version: 
+    m_Version: 3.1
   m_ItemDefinitionAttributeCollection:
     m_AttributeCollectionData:
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.Sprite,

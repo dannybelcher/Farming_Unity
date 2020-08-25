@@ -9,6 +9,11 @@ public class Farmer : MonoBehaviour
 
     public GameObject[] plantGrowthCycle;
 
+    public Animator anim;
+    public AnimationClip hoeClip;
+    public AnimationClip waterClip;
+
+
     private void Start()
     {
         inventory = this.gameObject.GetComponent<Inventory>();
@@ -18,12 +23,10 @@ public class Farmer : MonoBehaviour
         ItemCollection equipped = inventory.GetItemCollection("Equipped");
         if (inventory.HasItem(itemInfo) && inventory.GetItemAmount(itemInfo.Item) > 1)
         {
-            Debug.Log(inventory.HasItem(itemInfo));
             inventory.RemoveItem(itemInfo);
         }
         else if (equipped.HasItem(itemInfo))
         {
-            Debug.Log(equipped.HasItem(itemInfo));
             equipped.RemoveItem(itemInfo);
         }
     }

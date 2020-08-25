@@ -26,14 +26,14 @@ public class UseTool : ItemObjectAction
         {
             if (farmer.currentGround != null && !farmer.currentGround.isTilled)
             {
-            farmer.currentGround.TillSoil();
+                farmer.currentGround.TillSoil();
             }
         }
         if (tool.Equals("WateringCan"))
         { 
             if(farmer.currentGround != null && farmer.currentGround.isTilled && !farmer.currentGround.isWatered)
             {
-            farmer.currentGround.WaterSoil();
+                farmer.currentGround.WaterSoil();
             }
         }
     }
