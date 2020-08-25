@@ -51,7 +51,6 @@ namespace Opsive.UltimateInventorySystem.Demo.UI
         {
             for (int i = 0; i < m_ItemHotbarSlots.Length; i++) {
                 if (!m_Character.CharacterInput.QuickItem(i)) { continue; }
-
                 UseItem(m_ItemHotbarSlots[i].ItemInfo);
             }
         }

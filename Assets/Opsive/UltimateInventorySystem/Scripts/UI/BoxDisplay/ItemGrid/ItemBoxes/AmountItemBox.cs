@@ -17,7 +17,7 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay.ItemGrid.ItemBoxes
         [Tooltip("The amount text.")]
         [SerializeField] protected Text m_AmountText;
         [Tooltip("Do not show amount if it is 1 or lower.")]
-        [SerializeField] protected bool m_HideAmountIfSingle;
+        [SerializeField] protected bool m_HideAmountIfSingle = true;
 
         /// <summary>
         /// Set the value.
@@ -25,6 +25,7 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay.ItemGrid.ItemBoxes
         /// <param name="info">The item info.</param>
         public override void SetValue(ItemInfo info)
         {
+            m_HideAmountIfSingle = true;
             if (m_HideAmountIfSingle && info.Amount <= 1) {
                 m_AmountText.text = "";
             } else {
@@ -39,5 +40,6 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay.ItemGrid.ItemBoxes
         {
             m_AmountText.text = "";
         }
+        public bool HideAmount { get => m_HideAmountIfSingle; set => m_HideAmountIfSingle = value; }
     }
 }

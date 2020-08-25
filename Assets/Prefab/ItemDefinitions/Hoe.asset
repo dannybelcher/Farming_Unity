@@ -31,8 +31,8 @@ MonoBehaviour:
       m_ValuePositions: 0000000004000000050000000500000009000000090000000d00000011000000
       m_Values: 49636f6e0101000000ab924cdd0000000001000000
       m_UnityObjects:
-      - {fileID: 21300000, guid: a60f1a844880b4617b3091ff840af068, type: 3}
-      - {fileID: 21300000, guid: a60f1a844880b4617b3091ff840af068, type: 3}
+      - {fileID: 21300000, guid: af5f18cd5118683439655b985c2cb4cf, type: 3}
+      - {fileID: 21300000, guid: af5f18cd5118683439655b985c2cb4cf, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
@@ -82,9 +82,9 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
-      m_Values: 507269636501000000003c234739
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79ef550e43b
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000001200000012000000
+      m_Values: 507269636501000000003c2347390000000000000000
       m_UnityObjects: []
       m_Version: 3.1
   m_DefaultItem:
