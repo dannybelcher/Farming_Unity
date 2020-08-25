@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4696701058152734748}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.03.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39,7 +39,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6034613091489812409}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-hand.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -88,7 +88,7 @@ GameObject:
   - component: {fileID: 7529201807671416623}
   - component: {fileID: 6248862537347254842}
   - component: {fileID: 2544640685119964223}
-  m_Layer: 2
+  m_Layer: 8
   m_Name: Player Character
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -227,7 +227,7 @@ MonoBehaviour:
     m_ValuePositions: 00000000040000000400000008000000080000000c0000000c000000100000001000000014000000200000002400000028000000280000002c0000002c00000004010000080100000c0100001001000014010000180100001c0100002001000024010000280100002c0100003001000034010000380100003c0100004001000044010000480100004c0100005001000054010000580100005c010000600100006101000062010000630100006401000065010000660100006701000068010000690100006a0100006b0100006c0100006d0100006e0100006f010000700100007101000072010000730100007401000075010000760100007a0100007d0100007d010000190200001d0200002102000025020000290200002d0200003102000035020000390200003d0200004102000045020000490200004d0200005102000055020000590200005d0200006102000065020000660200006702000068020000690200006a0200006b0200006c0200006d0200006e0200006f020000700200007102000072020000730200007402000075020000760200007702000078020000790200007a0200007b0200007c02000080020000830200008302000087020000870200008b020000910200009502000099020000990200009d0200009d020000a1020000a1020000a5020000a9020000ad020000b1020000b1020000b5020000b5020000b9020000b9020000bd020000c1020000c5020000c9020000c9020000cd020000cd020000a5030000a9030000ad030000b1030000b5030000b9030000bd030000c1030000c5030000c9030000cd030000d1030000d5030000d9030000dd030000e1030000e5030000e9030000ed030000f1030000f5030000f9030000fd0300000104000002040000030400000404000005040000060400000704000008040000090400000a0400000b0400000c0400000d0400000e0400000f04000010040000110400001204000013040000140400001504000016040000170400001b0400001e0400001e040000ba040000be040000c2040000c6040000ca040000ce040000d2040000d6040000da040000de040000e2040000e6040000ea040000ee040000f2040000f6040000fa040000fe04000002050000060500000705000008050000090500000a0500000b0500000c0500000d0500000e0500000f050000100500001105000012050000130500001405000015050000160500001705000018050000190500001a0500001b0500001c0500001d0500001e05000022050000250500002505000029050000290500002d0500002d050000310500003505000035050000
     m_Values: 4d61696e010000000500000001000000f77e6e09576f6f64656e2053776f72644f27537b00000000020000004f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e41747472696275746553797374656d2e41747472696275746560315b5b4f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e44617461537472756374757265732e4974656d416d6f756e74732c204f70736976652e556c74696d617465496e76656e746f727953797374656d2c2056657273696f6e3d302e302e302e302c2043756c747572653d6e65757472616c2c205075626c69634b6579546f6b656e3d6e756c6c5d5d0a0000000d00eb255b713f72086efd3934ebab2af446621ba8823c4a6a0d994035481f3faedf32ad8165a2850a000000000000000500000006000000060000000a0000000a0000000e0000000e000000120000001200000016000000536c6f7473000000000076e59f4e000000000000000000000000332e314f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e41747472696275746553797374656d2e41747472696275746560315b5b53797374656d2e496e7433322c206d73636f726c69622c2056657273696f6e3d342e302e302e302c2043756c747572653d6e65757472616c2c205075626c69634b6579546f6b656e3d623737613563353631393334653038395d5d080000000d00eb255b713f72086efd3934ebab2af446621ba8823c4a424b280f861dc27b08000000000000000600000007000000070000000b0000000b0000000f000000130000001700000041747461636b000000000070bf4e97000000000500000000000000332e3102000000540a42d5506f74696f6eb492caef010000000000000001000000a6020cc0576f6f64f6d6ef140200000000000000010000009eaefd97486f6f646fa5487803000000020000004f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e41747472696275746553797374656d2e41747472696275746560315b5b4f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e44617461537472756374757265732e4974656d416d6f756e74732c204f70736976652e556c74696d617465496e76656e746f727953797374656d2c2056657273696f6e3d302e302e302e302c2043756c747572653d6e65757472616c2c205075626c69634b6579546f6b656e3d6e756c6c5d5d0a0000000d00eb255b713f72086efd3934ebab2af446621ba8823c4a6a0d994035481f3faedf32ad8165a2850a000000000000000500000006000000060000000a0000000a0000000e0000000e000000120000001200000016000000536c6f7473000000000076e59f4e000000000000000000000000332e314f70736976652e556c74696d617465496e76656e746f727953797374656d2e436f72652e41747472696275746553797374656d2e41747472696275746560315b5b53797374656d2e496e7433322c206d73636f726c69622c2056657273696f6e3d342e302e302e302c2043756c747572653d6e65757472616c2c205075626c69634b6579546f6b656e3d623737613563353631393334653038395d5d080000000d00eb255b713f72086efd3934ebab2af446621ba8823c4a424b280f861dc27b08000000000000000700000008000000080000000c0000000c000000100000001400000018000000446566656e73650000000000cb613fc9000000000100000000000000332e3100000000e8f8f7be00000000ffffffff00000000
     m_UnityObjects:
-    - {fileID: 0}
+    - {fileID: 11400000, guid: 5a8f96a8f286643408b946fe752bf54d, type: 2}
     - {fileID: 11400000, guid: 0ccd5a067baafb141895dceb4c47ec18, type: 2}
     - {fileID: 11400000, guid: ec5af14f29110754eacd3ff5d37adce6, type: 2}
     - {fileID: 11400000, guid: 7e2093e4981983f49959a166384ecee2, type: 2}
@@ -308,9 +308,9 @@ MonoBehaviour:
       m_ValuePositions: 000000000400000008000000080000000c00000010000000100000001400000018000000180000001c000000
       m_Values: 0300000003000000340000000000000006000000010000001900000002000000
       m_UnityObjects:
-      - {fileID: 0}
+      - {fileID: 11400000, guid: 48404f8843544c44cbdae0504f985eeb, type: 2}
       - {fileID: 11400000, guid: 8a36b085376104041907aebbb9cf542b, type: 2}
-      - {fileID: 0}
+      - {fileID: 11400000, guid: 2ba90964d00e500428100eaa4809e67d, type: 2}
       m_Version: 3.1
 --- !u!114 &8332643532179998441
 MonoBehaviour:
@@ -347,7 +347,7 @@ MonoBehaviour:
   m_ItemSlotSet: {fileID: 11400000, guid: 015a81d8bf27bff46a8a2dbf3899169a, type: 2}
   m_Slots:
   - m_Name: Right Hand
-    m_Category: {fileID: 11400000, guid: 254f670d711d8054c83e81d0dacdf2d4, type: 2}
+    m_Category: {fileID: 11400000, guid: af709a2c720e59949a5398cba38d76ac, type: 2}
     m_IsSkinnedEquipment: 0
     m_Transform: {fileID: 938042923402363760}
     m_ItemObject: {fileID: 0}
@@ -502,7 +502,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5905434439881057514}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-shoulder.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -533,7 +533,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3023941603601362841}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-spine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -564,7 +564,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5210809561545015529}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.03.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -594,7 +594,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7383838915898204461}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.02.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -625,7 +625,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6237151370185729430}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-forearm.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -656,7 +656,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 939118166405254301}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-chest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -689,7 +689,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1757752088079545289}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.02.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -720,7 +720,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4482803466093405428}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.03.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -750,7 +750,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9024291493727200251}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.02.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -781,7 +781,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7110597134087626473}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.01.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -812,7 +812,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1971383348151485605}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.02.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -843,7 +843,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6588802581784430598}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.01.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -874,7 +874,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6489083294996908508}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-neck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -906,7 +906,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1601742964394825004}
   - component: {fileID: 128687825848932839}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Hair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1040,7 +1040,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 177985087426848955}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-spine2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1071,7 +1071,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6426323366447386590}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1102,7 +1102,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1590466057802539838}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-hand.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1137,7 +1137,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5271130656150358424}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-upper_arm.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1168,7 +1168,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8764154453621922378}
-  m_Layer: 2
+  m_Layer: 8
   m_Name: Interactor Indicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1199,7 +1199,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8151415741152638664}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thigh.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1230,7 +1230,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 88379461009203273}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.03.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1260,7 +1260,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 664591414106401445}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-toe.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1290,7 +1290,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7975184510508265459}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.01.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1321,7 +1321,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6837497831513346817}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.01.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1352,7 +1352,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3464036960972550212}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.02.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1384,7 +1384,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4368448940386685760}
   - component: {fileID: 7434088428963521615}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1520,7 +1520,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7958640330884466048}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.03.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1550,7 +1550,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5715714406344315196}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-toe.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1580,7 +1580,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6135153269215347940}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-hips
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1613,7 +1613,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1932616786853083649}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.02.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1644,7 +1644,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6065197592564366220}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.03.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1674,7 +1674,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8778144842318343971}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.02.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1705,7 +1705,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 592939476823717772}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.01.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1740,7 +1740,7 @@ GameObject:
   - component: {fileID: 8381135493137639561}
   - component: {fileID: 8036803901304336419}
   - component: {fileID: 2709731587500331161}
-  m_Layer: 2
+  m_Layer: 8
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1849,7 +1849,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3425118019899602016}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.02.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1880,7 +1880,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1098103469601896373}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-shin.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1911,7 +1911,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6270443545400766890}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: rig
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1943,7 +1943,7 @@ GameObject:
   m_Component:
   - component: {fileID: 560597915180717653}
   - component: {fileID: 3412389782400018167}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Boots
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2077,7 +2077,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2621619317711138555}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.02.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2108,7 +2108,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7543161040911739185}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-forearm.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2139,7 +2139,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2784362545880912961}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.02.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2170,7 +2170,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6433819410438215338}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thigh.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2201,7 +2201,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5240579875925457016}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.03.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2231,7 +2231,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9010479268515609839}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_middle.01.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2264,7 +2264,7 @@ GameObject:
   - component: {fileID: 8487398813827381054}
   - component: {fileID: 9026447479724201501}
   - component: {fileID: 5647689279016258954}
-  m_Layer: 2
+  m_Layer: 8
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2419,7 +2419,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3756346186351220551}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2449,7 +2449,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4873589167048277502}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_pinky.03.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2479,7 +2479,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1553469015907706814}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-foot.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2510,7 +2510,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6445216304512477406}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.01.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2541,7 +2541,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9070482452435443272}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-shoulder.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2572,7 +2572,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4318355738100486028}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.01.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2603,7 +2603,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8210888094079056812}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-upper_arm.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2634,7 +2634,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5525983198719677701}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.01.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2666,7 +2666,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2604974958428867557}
   - component: {fileID: 6344970246007747090}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Shirt
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2800,7 +2800,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1794297719030388724}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-foot.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2831,7 +2831,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2721562275580975285}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-thumb.03.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2861,7 +2861,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 938042923402363760}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Right Hand Item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2891,7 +2891,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6862665710522625339}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_ring.01.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2922,7 +2922,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2566352764815423433}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-shin.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2953,7 +2953,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2879647021807354333}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: ORG-f_index.03.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}

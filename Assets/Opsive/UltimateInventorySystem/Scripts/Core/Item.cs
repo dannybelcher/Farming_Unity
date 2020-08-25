@@ -11,6 +11,7 @@ namespace Opsive.UltimateInventorySystem.Core
     using Opsive.Shared.Utility;
     using Opsive.UltimateInventorySystem.Core.AttributeSystem;
     using Opsive.UltimateInventorySystem.Core.InventoryCollections;
+    using Opsive.UltimateInventorySystem.Utility;
     using System;
     using System.Collections.Generic;
     using UnityEngine;
@@ -124,7 +125,7 @@ namespace Opsive.UltimateInventorySystem.Core
             }
 
             //Register (item can be replaced by an existing registered item).
-            if (manager != null) {
+            if (InterfaceUtility.IsNotNull(manager)) {
                 manager.Register.ItemRegister.Register(ref createdItem);
             }
 
@@ -180,7 +181,9 @@ namespace Opsive.UltimateInventorySystem.Core
             if (lhs.GetType() != rhs.GetType()) { return false; }
 
             if (lhs.Category != rhs.Category) { return false; }
+            if (lhs.Category == null || rhs.Category == null) { return false; }
             if (lhs.ItemDefinition != rhs.ItemDefinition) { return false; }
+            if (lhs.ItemDefinition == null || rhs.ItemDefinition == null) { return false; }
 
             if (lhs.m_ItemAttributeCollection.Count != rhs.m_ItemAttributeCollection.Count) {
                 return false;
@@ -757,6 +760,10 @@ namespace Opsive.UltimateInventorySystem.Core
             if (ReferenceEquals(other, null)) { return false; }
             if (ReferenceEquals(this, other)) { return true; }
             if (other.GetType() != GetType()) { return false; }
+            if (Category != other.Category) { return false; }
+            if (Category == null || other.Category == null) { return false;}
+            if (ItemDefinition != other.ItemDefinition) { return false; }
+            if (ItemDefinition == null || other.ItemDefinition == null) { return false;}
             if (ItemDefinition.IsMutable) { return false; }
 
             //the equality is used to compare items before register, so the ID might not match yet.
@@ -764,8 +771,6 @@ namespace Opsive.UltimateInventorySystem.Core
             /*if(ItemDefinition.ID != other.ItemDefinition.ID) {
                 return false;
             }*/
-            if (Category != other.Category) { return false; }
-            if (ItemDefinition != other.ItemDefinition) { return false; }
 
             if (m_ItemAttributeCollection.Count != other.m_ItemAttributeCollection.Count) {
                 return false;

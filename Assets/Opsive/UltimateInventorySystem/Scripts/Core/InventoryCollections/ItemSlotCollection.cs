@@ -229,7 +229,7 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
         /// <returns>True if the item was removed.</returns>
         public ItemInfo RemoveItem(int slotIndex, int amount = -1)
         {
-            if (slotIndex < 0 || slotIndex >= m_ItemsBySlot.Length) { return (0, null, this); }
+            if (slotIndex < 0 || slotIndex >= m_ItemsBySlot.Length) { return (ItemAmount.None, this); }
 
             var itemToRemove = m_ItemsBySlot[slotIndex];
             var amountToRemove = amount > 0 ? amount : itemToRemove.Amount;

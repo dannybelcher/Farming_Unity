@@ -214,6 +214,9 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
         {
             m_ItemCollections.Add(itemCollection);
             itemCollection.Initialize(this, true);
+            if (Application.isPlaying) {
+                EventHandler.RegisterEvent(itemCollection, EventNames.c_ItemCollection_OnUpdate, () => OnItemCollectionUpdate(itemCollection));
+            }
         }
 
         /// <summary>
@@ -224,6 +227,10 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
         {
             m_ItemCollections.Remove(itemCollection);
             itemCollection.Initialize(null, true);
+            if (Application.isPlaying) {
+                EventHandler.UnregisterEvent(itemCollection, EventNames.c_ItemCollection_OnUpdate,
+                    () => OnItemCollectionUpdate(itemCollection));
+            }
         }
 
         /// <summary>

@@ -21,6 +21,7 @@ public class Farmer : MonoBehaviour
     public void RemoveItem(ItemInfo itemInfo)
     {
         ItemCollection equipped = inventory.GetItemCollection("Equipped");
+
         if (inventory.HasItem(itemInfo) && inventory.GetItemAmount(itemInfo.Item) > 1)
         {
             inventory.RemoveItem(itemInfo);

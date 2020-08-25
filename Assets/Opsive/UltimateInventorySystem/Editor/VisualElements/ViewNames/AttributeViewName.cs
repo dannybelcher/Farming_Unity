@@ -81,7 +81,7 @@ namespace Opsive.UltimateInventorySystem.Editor.VisualElements.ViewNames
 
             var sourceCategory = Attribute.GetSourceCategory();
             SetBoxColor(m_SourceBox, sourceCategory);
-            m_SourceBox.SetChar("");
+            m_SourceBox.SetChar(GetAttributeVariantTypeChar());
             m_SourceBox.tooltip = $"Source Category is {sourceCategory}.";
             m_SourceBox.SetClickAction(() => Managers.MainManagerWindow.NavigateTo(sourceCategory));
 
@@ -91,6 +91,17 @@ namespace Opsive.UltimateInventorySystem.Editor.VisualElements.ViewNames
             m_InheritBox.SetChar(inheritChar);
             m_InheritBox.tooltip = inheritTooltip;
             m_InheritBox.SetClickAction(() => Managers.MainManagerWindow.NavigateTo(inheritObject));
+        }
+
+        private string GetAttributeVariantTypeChar()
+        {
+            if (Attribute.VariantType == VariantType.Inherit) { return "I"; }
+
+            if (Attribute.VariantType == VariantType.Override) { return "O"; }
+
+            if (Attribute.VariantType == VariantType.Modify) { return "M"; }
+
+            return "";
         }
 
         /// <summary>

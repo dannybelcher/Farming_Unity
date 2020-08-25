@@ -37,7 +37,7 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
                 m_ItemStacks = new List<ItemStack>();
                 for (int i = 0; i < m_NumberOfStacks; i++) {
                     var itemStack = new ItemStack();
-                    itemStack.Initialize((0, null), this);
+                    itemStack.Initialize(ItemAmount.None, this);
                     m_ItemStacks.Add(itemStack);
                 }
             }
@@ -187,7 +187,7 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
                 var newAmount = itemStackToRemove.Amount - itemInfo.Amount;
                 if (newAmount <= 0) {
                     removed = itemStackToRemove.Amount;
-                    itemStackToRemove.Initialize((0, null), this);
+                    itemStackToRemove.Initialize(ItemAmount.None, this);
                     itemInfo.Item.RemoveItemCollection(this);
                 } else {
                     removed = itemInfo.Amount;
@@ -203,7 +203,7 @@ namespace Opsive.UltimateInventorySystem.Core.InventoryCollections
                     var newAmount = itemStackToRemove.Amount - itemInfo.Amount;
                     if (newAmount <= 0) {
                         removed = itemStackToRemove.Amount;
-                        itemStackToRemove.Initialize((0, null), this);
+                        itemStackToRemove.Initialize(ItemAmount.None, this);
                         itemInfo.Item.RemoveItemCollection(this);
                     } else {
                         removed = itemInfo.Amount;

@@ -372,7 +372,7 @@ namespace Opsive.UltimateInventorySystem.Editor.Managers
 
             //Validate ItemDefinitions.
             if (autoFix) {
-                var amountRemoved = itemCategory.Elements.RemoveAll(x => x == null || x.IsInitialized == false);
+                var amountRemoved = itemCategory.Elements.RemoveAll(x => x == null || x.IsInitialized == false || x.Category != itemCategory);
                 if (amountRemoved != 0) {
                     ItemCategoryEditorUtility.SetItemCategoryDirty(itemCategory, true);
                 }
@@ -695,7 +695,7 @@ namespace Opsive.UltimateInventorySystem.Editor.Managers
 
             //Validate Recipes.
             if (autoFix) {
-                var amountRemoved = category.Elements.RemoveAll(x => x == null || x.IsInitialized == false);
+                var amountRemoved = category.Elements.RemoveAll(x => x == null || x.IsInitialized == false || x.Category != category);
                 if (amountRemoved != 0) {
                     CraftingCategoryEditorUtility.SetCraftingCategoryDirty(category, true);
                 }

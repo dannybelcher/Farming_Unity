@@ -324,6 +324,11 @@ namespace Opsive.UltimateInventorySystem.Core
         {
             if (AddElementConditions(element) == false) { return false; }
 
+            if (m_Elements == null) {
+                Debug.LogError($"The category: '{this}' was not initialized");
+                return false;
+            }
+            
             for (int i = 0; i < m_Elements.Count; i++) {
                 if (m_Elements[i] == element) {
                     return true;

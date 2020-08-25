@@ -16,6 +16,8 @@ namespace Opsive.UltimateInventorySystem.Core.DataStructures
     [Serializable]
     public struct ItemInfo : IEquatable<ItemInfo>
     {
+        public static ItemInfo None => new ItemInfo();
+
         [Tooltip("The item amount.")]
         [SerializeField] private ItemAmount m_ItemAmount;
         [Tooltip("The item collection.")]

@@ -858,7 +858,7 @@ namespace Opsive.UltimateInventorySystem.Core.AttributeSystem
                 var parameter = @group[1].Value;
                 if (parameter == Name) {
                     var errorMessage =
-                        $"Expression Error: The attribute {Name} cannot reference itself because it will cause an infinit loop";
+                        $"Expression Error: The attribute '{Name}' on the object '{GetAttachedObject()}' cannot reference itself because it will cause an infinit loop";
                     Debug.LogWarning(errorMessage);
 
                     return (false, errorMessage);
@@ -872,7 +872,7 @@ namespace Opsive.UltimateInventorySystem.Core.AttributeSystem
                 var parameter = @group[1].Value;
                 if (parameter == Name) {
                     var errorMessage =
-                        $"Expression Error: The attribute {Name} cannot reference itself because it will cause an infinite loop";
+                        $"Expression Error: The attribute '{Name}' on the object '{GetAttachedObject()}' cannot reference itself because it will cause an infinite loop";
                     Debug.LogWarning(errorMessage);
 
                     return (false, errorMessage);
@@ -971,8 +971,10 @@ namespace Opsive.UltimateInventorySystem.Core.AttributeSystem
                         ? $@"\[{parameter}\]"
                         : $@"\$\[{parameter}\]";
 
-                    newStringExpression = Regex.Replace(newStringExpression, pattern,
-                        attribute.GetValueAsObject().ToString());
+                    var attributeValue = attribute.GetValueAsObject();
+                    var attributeValueText = attributeValue != null ? attributeValue.ToString() : "";
+                    
+                    newStringExpression = Regex.Replace(newStringExpression, pattern, attributeValueText);
 
                 } else {
                     message += $" ; relative attribute ( {parameter} ) does not exist ; ";
@@ -1045,92 +1047,7 @@ namespace Opsive.UltimateInventorySystem.Core.AttributeSystem
                    && m_VariantType == other.m_VariantType
                    && m_ModifyExpression == other.m_ModifyExpression;
         }
-
-        /*/// <summary>
-        /// Equals is not a Reference equals, it is a parameters equivalence check.
-        /// Note it does not check the equivalence of the value only the parameters.
-        /// TODO Is this really correct? Should it not check for value equivalence too? It does that in the inherited function so maybe that's enough.
-        /// </summary>
-        /// <param name="other">The other attribute.</param>
-        /// <returns>True if parameters are equivalent.</returns>
-        public virtual bool Equals(AttributeBase other)
-        {
-            if (ReferenceEquals(null, other)) {
-                return false;
-            }
-
-            if (ReferenceEquals(this, other)) {
-                return true;
-            }
-
-            return m_Name == other.m_Name
-                   && m_IsPreEvaluated == other.m_IsPreEvaluated
-                   && m_VariantType == other.m_VariantType
-                   && m_ModifyExpression == other.m_ModifyExpression;
-        }
-
-        /// <summary>
-        /// Returns true if equivalent, not just a reference Equals.
-        /// </summary>
-        /// <param name="obj">Another object.</param>
-        /// <returns>True if equivalent.</returns>
-        public override bool Equals(object obj)
-        {
-            if (ReferenceEquals(null, obj)) {
-                return false;
-            }
-
-            if (ReferenceEquals(this, obj)) {
-                return true;
-            }
-
-            if (obj.GetType() != this.GetType()) {
-                return false;
-            }
-
-            return Equals((AttributeBase)obj);
-        }
-
-        /// <summary>
-        /// Returns a custom hashcode which is defined by the parameters of the attribute.
-        /// TODO Is this really correct? Should it not check mutability of the attribute? Its not a good idea to use non-ReadOnly to compute the hashCode .
-        /// </summary>
-        /// <returns>The hash code.</returns>
-        public override int GetHashCode()
-        {
-            unchecked {
-                var hashCode = (m_Name != null ? m_Name.GetHashCode() : 0);
-                hashCode = (hashCode * 397) ^ (int)m_VariantType;
-                hashCode = (hashCode * 397) ^ (m_ModifyExpression != null ? m_ModifyExpression.GetHashCode() : 0);
-                return hashCode;
-            }
-        }
-
-        /// <summary>
-        /// Do an Equivalence check.
-        /// </summary>
-        /// <param name="lhs">Left hand side attribute.</param>
-        /// <param name="rhs">Right hand side attribute.</param>
-        /// <returns>True if equivalent.</returns>
-        public static bool operator ==(AttributeBase lhs, AttributeBase rhs)
-        {
-            if (ReferenceEquals(lhs, null)) {
-                return ReferenceEquals(rhs, null);
-            }
-
-            return lhs.Equals(rhs);
-        }
-
-        /// <summary>
-        /// Do an Equivalence check.
-        /// </summary>
-        /// <param name="lhs">Left hand side attribute.</param>
-        /// <param name="rhs">Right hand side attribute.</param>
-        /// <returns>True if not equivalent.</returns>
-        public static bool operator !=(AttributeBase lhs, AttributeBase rhs)
-        {
-            return !(lhs == rhs);
-        }*/
+        
         #endregion
     }
 }

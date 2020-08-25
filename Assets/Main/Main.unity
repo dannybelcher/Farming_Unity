@@ -2772,6 +2772,21 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 8439798291518117101, guid: 712ccbee4c92b6241856f8eaf476c7a0,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439798292270882585, guid: 712ccbee4c92b6241856f8eaf476c7a0,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439798292321222016, guid: 712ccbee4c92b6241856f8eaf476c7a0,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8439798293005555357, guid: 712ccbee4c92b6241856f8eaf476c7a0,
         type: 3}
       propertyPath: m_LocalPosition.x
