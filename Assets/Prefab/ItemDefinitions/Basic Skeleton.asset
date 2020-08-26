@@ -47,16 +47,16 @@ MonoBehaviour:
       m_ValuePositions: 000000000c0000000d0000000d00000011000000110000001500000019000000
       m_Values: 5069636b75705072656661620100000000ddbb586cffffffff00000000
       m_UnityObjects:
-      - {fileID: 1394257913490840763, guid: 427be4eadd7d3fd4e960c2790ba78d6b, type: 3}
+      - {fileID: 1068037597256404, guid: 3b34afe598dadcf449e3242bdd3542e0, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
       m_ValuePositions: 000000000f00000010000000100000001400000014000000180000001c000000
-      m_Values: 45717569706d656e7450726566616201010000000d1a33b30000000001000000
+      m_Values: 45717569706d656e7450726566616201000000000d1a33b30000000001000000
       m_UnityObjects:
       - {fileID: 3871599412142981037, guid: 9091a6a20d5d56f4a87d9aef52650df5, type: 3}
-      - {fileID: 3871599412142981037, guid: 9091a6a20d5d56f4a87d9aef52650df5, type: 3}
+      - {fileID: 1068037597256404, guid: 3b34afe598dadcf449e3242bdd3542e0, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Int32,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
@@ -87,8 +87,8 @@ MonoBehaviour:
       m_ValuePositions: 000000000d0000000e0000000e0000001200000012000000160000001a000000
       m_Values: 537061776e6564507265666162010100000087d701170000000001000000
       m_UnityObjects:
-      - {fileID: 100138, guid: 063fb308a99ef4d94bca2ed5cddb15c1, type: 3}
-      - {fileID: 100138, guid: 063fb308a99ef4d94bca2ed5cddb15c1, type: 3}
+      - {fileID: 5493363986741180242, guid: 75b6ee08dcf5f1c44bad248803c44e99, type: 3}
+      - {fileID: 5493363986741180242, guid: 75b6ee08dcf5f1c44bad248803c44e99, type: 3}
       m_Version: 3.1
   m_DefaultItem:
     m_ID: 302813611
