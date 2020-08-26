@@ -33,7 +33,7 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 22d6dcdd8e29a5b4987a28e2981acb21, type: 2}
     - {fileID: 11400000, guid: 8c2029e6c4934814a9314a2ddd365d60, type: 2}
     - {fileID: 11400000, guid: d0e57aaae34c0cd4f80ff7fa57e120bd, type: 2}
-    - {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
+    - {fileID: 11400000, guid: 1ce8a60c93adee74799cde0150f00587, type: 2}
     m_Version: 3.1
   m_ElementsData:
     m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemDefinition,

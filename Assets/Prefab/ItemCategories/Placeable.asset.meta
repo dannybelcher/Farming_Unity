@@ -1,11 +1,10 @@
 fileFormatVersion: 2
-guid: 38398c03d3e712c4cb9df6341da9f42c
+guid: 1ce8a60c93adee74799cde0150f00587
 labels:
-- DemoInventoryDatabase
-- DemoRecipesWithCurrency
+- Database
 NativeFormatImporter:
   externalObjects: {}
-  mainObjectFileID: 11400000
+  mainObjectFileID: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

@@ -40,24 +40,24 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 411119d59170d0445967dc7a71b2ae8c, type: 2}
   - {fileID: 11400000, guid: d0e57aaae34c0cd4f80ff7fa57e120bd, type: 2}
   - {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
+  - {fileID: 11400000, guid: 1ce8a60c93adee74799cde0150f00587, type: 2}
+  - {fileID: 11400000, guid: efa8594b28ee04e47942e1bc17c2d2fc, type: 2}
   m_ItemDefinitions:
   - {fileID: 11400000, guid: c264f44cc0c8fe440ba8b7e588cc99d7, type: 2}
   - {fileID: 11400000, guid: e47303316b77912499405d36edb0f18a, type: 2}
   - {fileID: 11400000, guid: 6e158198a864cfd4ab8c503a78cbe209, type: 2}
   - {fileID: 11400000, guid: 98678338a878f6240a0716cf80bd167c, type: 2}
+  - {fileID: 11400000, guid: 6c3e633a1020f154f8054992fdde451e, type: 2}
+  - {fileID: 11400000, guid: 6333ca26a7e983e4f83683b9c0db9792, type: 2}
+  - {fileID: 11400000, guid: edd0a7a2253df8044b54cfef0f00052e, type: 2}
+  - {fileID: 11400000, guid: 73c3f09d884f8e240ad2643423270da4, type: 2}
   m_Currencies:
   - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
   m_CraftingRecipes:
-  - {fileID: 11400000, guid: 0755e18fe3130e14c84f297dc10b4caf, type: 2}
-  - {fileID: 11400000, guid: e23bf55e54874cd43bc57057046df773, type: 2}
-  - {fileID: 11400000, guid: 38398c03d3e712c4cb9df6341da9f42c, type: 2}
-  - {fileID: 11400000, guid: 7de042a79e80cb643a9c5ae228352bad, type: 2}
-  - {fileID: 11400000, guid: 4c226e43449dba24db3890cbacd07658, type: 2}
-  - {fileID: 11400000, guid: 13c56bd3fa9575342bbe41ba5c2ea7e5, type: 2}
-  - {fileID: 11400000, guid: 5edec7a7a01d714418a8bd70d6d83935, type: 2}
-  - {fileID: 11400000, guid: dba95d664e4cd0049a345e6433ac36bc, type: 2}
+  - {fileID: 11400000, guid: e001d39d3a95ae64ab6922bac05f9acf, type: 2}
   m_CraftingCategories:
   - {fileID: 11400000, guid: cc26caf2f27eea7468393d19d008eb2b, type: 2}
   - {fileID: 11400000, guid: 5ed79e44ead63964881bbd6b8367228d, type: 2}
   - {fileID: 11400000, guid: 117da04631456eb49a4e9464efa3c89d, type: 2}
   - {fileID: 11400000, guid: a0f39a031cf94b041ab6a4420e75d08e, type: 2}
+  - {fileID: 11400000, guid: abc6442646ccb9943b6e298bb08873f2, type: 2}

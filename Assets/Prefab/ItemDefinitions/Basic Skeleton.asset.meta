@@ -1,8 +1,8 @@
 fileFormatVersion: 2
-guid: dba95d664e4cd0049a345e6433ac36bc
+guid: 6333ca26a7e983e4f83683b9c0db9792
 labels:
-- Demo Recipes With Currency
-- DemoInventoryDatabase
+- Database
+- Uncategorized
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 0

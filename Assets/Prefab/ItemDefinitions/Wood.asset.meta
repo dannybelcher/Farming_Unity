@@ -1,7 +1,7 @@
 fileFormatVersion: 2
-guid: 4c226e43449dba24db3890cbacd07658
+guid: edd0a7a2253df8044b54cfef0f00052e
 labels:
-- DemoInventoryDatabase
+- Database
 - Uncategorized
 NativeFormatImporter:
   externalObjects: {}
