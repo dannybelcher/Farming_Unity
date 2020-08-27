@@ -9,31 +9,36 @@ using UnityEditor;
 
 public class UseTool : ItemObjectAction
 {
-    //public Trigger trigger;
+    private Trigger hoeTrigger;
+    private Trigger waterTrigger;
     private Farmer farmer;
 
     private Soil soil;
     private string tool;
-    
+
+    private bool canUse;
     private void Start()
     {
+        hoeTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
+        //waterTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
-        //PLAY GAME CREATOR ANIMATION
-        if(tool.Equals("Hoe"))
+        if (farmer.currentGround != null)
         {
-            if (farmer.currentGround != null && !farmer.currentGround.isTilled)
+            farmer.transform.LookAt(farmer.currentGround.transform);
+            if (tool.Equals("Hoe"))
             {
                 farmer.currentGround.TillSoil();
+                hoeTrigger.Execute();//sets active animation and blocks raycast
             }
-        }
-        if (tool.Equals("WateringCan"))
-        { 
-            if(farmer.currentGround != null && farmer.currentGround.isTilled && !farmer.currentGround.isWatered)
+            if (tool.Equals("WateringCan"))
             {
-                farmer.currentGround.WaterSoil();
+                if (farmer.currentGround != null && farmer.currentGround.isTilled && !farmer.currentGround.isWatered)
+                {
+                    farmer.currentGround.WaterSoil();
+                }
             }
         }
     }

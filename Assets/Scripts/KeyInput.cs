@@ -7,6 +7,7 @@ public class KeyInput : MonoBehaviour
     int currentIndex = 0;
     GameObject[] hotBarSlots;
 
+    bool takeInput;
     void OnGUI()
     {
         Event e = Event.current;

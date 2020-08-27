@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Soil
   - GroundCheck
+  - HoeTrigger
+  - WaterTrigger
   layers:
   - Default
   - TransparentFX
