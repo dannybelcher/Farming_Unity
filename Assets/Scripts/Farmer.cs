@@ -16,7 +16,7 @@ public class Farmer : MonoBehaviour
 
     private void Start()
     {
-        inventory = this.gameObject.GetComponent<Inventory>();
+        inventory = GetComponentInChildren<Inventory>();
     }
     public void RemoveItem(ItemInfo itemInfo)
     {
