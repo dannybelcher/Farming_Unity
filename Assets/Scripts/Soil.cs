@@ -117,7 +117,7 @@ public class Soil : MonoBehaviour
     }
     private void OnMouseExit()
     {
-            farmer.currentGround = null;
-            gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Standard");
+        farmer.currentGround = null;
+        gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Standard");
     }
 }

@@ -5,6 +5,10 @@ using UnityEngine;
 public class Farmer : MonoBehaviour
 {
     public Soil currentGround;
+    public Tree currentTree;
+    //tree class
+    //rock class
+
     public Inventory inventory;
 
     public GameObject[] plantGrowthCycle;
