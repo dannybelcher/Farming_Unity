@@ -27,7 +27,7 @@ public class UseTool : ItemObjectAction
     {
         if (farmer.currentGround != null)
         {
-            farmer.transform.LookAt(farmer.currentGround.transform);
+            farmer.transform.LookAt(new Vector3(farmer.currentGround.transform.position.x, farmer.transform.position.y, farmer.currentGround.transform.position.z));
             if (tool.Equals("Hoe"))
             {
                 farmer.currentGround.TillSoil();
