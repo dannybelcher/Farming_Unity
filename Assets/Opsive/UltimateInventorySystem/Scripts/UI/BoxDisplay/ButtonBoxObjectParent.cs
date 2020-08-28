@@ -6,7 +6,6 @@
 
 namespace Opsive.UltimateInventorySystem.UI.BoxDisplay
 {
-    using Opsive.UltimateInventorySystem.UI.BoxDisplay.ItemGrid.ItemBoxes;
     using UnityEngine;
     using UnityEngine.UI;
 

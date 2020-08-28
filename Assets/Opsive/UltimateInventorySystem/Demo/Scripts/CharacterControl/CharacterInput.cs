@@ -82,10 +82,10 @@ namespace Opsive.UltimateInventorySystem.Demo.CharacterControl
         {
             for (int i = 0; i < m_QuickItemInput.Length; i++) {
                 if (m_QuickItemInput[i].HotbarIndex == index) {
-                    if (m_QuickItemInput[i].KeyStringInputCode.GetInput()) {
-                        return true; }
+                    if (m_QuickItemInput[i].KeyStringInputCode.GetInput()) { return true; }
                 }
             }
+
             return false;
         }
 
