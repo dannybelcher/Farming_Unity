@@ -4,8 +4,7 @@ using UnityEngine;
 
 public class Farmer : MonoBehaviour
 {
-    public Soil currentGround;
-    public Tree currentTree;
+    public Interactor interactor;
     //tree class
     //rock class
 

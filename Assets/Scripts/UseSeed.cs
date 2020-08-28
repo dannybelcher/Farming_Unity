@@ -23,13 +23,17 @@ public class UseSeed : ItemObjectAction
 
         farmer.plantGrowthCycle = PlantGrowthCycle;
         itemInfo = itemObject.ItemInfo;
-
-        if (farmer.currentGround != null && !farmer.currentGround.hasPlant && farmer.currentGround.isTilled)
+        if (farmer.interactor is Soil)
         {
-            farmer.currentGround.PlantSoil();
-            farmer.RemoveItem(itemInfo);
+            Soil soil = (Soil)farmer.interactor;
+
+            if (farmer.interactor != null && !soil.hasPlant && soil.isTilled)
+            {
+                soil.PlantSoil();
+                farmer.RemoveItem(itemInfo);
+            }
         }
-        farmer.plantGrowthCycle = null;
+            farmer.plantGrowthCycle = null;
     }
 
     public GameObject[] PlantGrowthCycle

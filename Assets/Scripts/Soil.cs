@@ -4,11 +4,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [Serializable]
-public class Soil : MonoBehaviour
+public class Soil : Interactor
 {
-
-    public Farmer farmer;
-
     public GameObject[] plantGrowthCycle;
     public GameObject currentPlant;
 
@@ -24,16 +21,15 @@ public class Soil : MonoBehaviour
     public Transform plantSpot;
 
     private int currentGrowthIndex;
-    private float maxDist = 2f;//UPGRADE DISTANCE 
     private void Start()
     {
+        base.Start();
         hasPlant = false;
         isTilled = false;
         isWatered = false;
         isDone = false;
 
         this.gameObject.GetComponent<Renderer>().material = defaultMat;
-        farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
     }
     private void Update()
     {
@@ -70,10 +66,7 @@ public class Soil : MonoBehaviour
     }
     public void GrowSoil()
     {
-        if (!isDone)
-        {
-            CheckForDone();
-        }
+        CheckForDone();
 
         if (hasPlant && isWatered && !isDone)
         {
@@ -97,27 +90,15 @@ public class Soil : MonoBehaviour
         }
         return plantGrowthCycle[currentGrowthIndex];
     }
-    public void CheckForDone()
+    public bool CheckForDone()
     {
-        if (hasPlant)
+        if (!isDone && hasPlant)
         {
             if ((currentGrowthIndex + 1) == plantGrowthCycle.Length)
             {
                 isDone = true;
             }
         }
-    }
-    private void OnMouseOver()
-    {
-        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
-        {
-            farmer.currentGround = this;
-            gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Self-Illumin/Outlined Diffuse");
-        }
-    }
-    private void OnMouseExit()
-    {
-        farmer.currentGround = null;
-        gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Standard");
+        return isDone;
     }
 }

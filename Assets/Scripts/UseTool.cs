@@ -12,8 +12,6 @@ public class UseTool : ItemObjectAction
     private Trigger hoeTrigger;
     private Trigger waterTrigger;
     private Farmer farmer;
-
-    private Soil soil;
     private string tool;
 
     private bool canUse;
@@ -25,19 +23,25 @@ public class UseTool : ItemObjectAction
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
-        if (farmer.currentGround != null)
+        if (farmer.interactor != null)
         {
-            farmer.transform.LookAt(new Vector3(farmer.currentGround.transform.position.x, farmer.transform.position.y, farmer.currentGround.transform.position.z));
-            if (tool.Equals("Hoe"))
+            farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
+
+            if (farmer.interactor is Soil)
             {
-                farmer.currentGround.TillSoil();
-                hoeTrigger.Execute();//sets active animation and blocks raycast
-            }
-            if (tool.Equals("WateringCan"))
-            {
-                if (farmer.currentGround != null && farmer.currentGround.isTilled && !farmer.currentGround.isWatered)
+                Soil soil = (Soil) farmer.interactor;
+                
+                if (tool.Equals("Hoe"))
                 {
-                    farmer.currentGround.WaterSoil();
+                    soil.TillSoil();
+                    hoeTrigger.Execute();//sets active animation and blocks raycast
+                }
+                if (tool.Equals("WateringCan"))
+                {
+                    if (farmer.interactor != null && soil.isTilled && !soil.isWatered)
+                    {
+                        soil.WaterSoil();
+                    }
                 }
             }
         }

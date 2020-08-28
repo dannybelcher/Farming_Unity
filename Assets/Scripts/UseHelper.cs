@@ -13,7 +13,6 @@ public class UseHelper : ItemObjectAction
     //public Trigger trigger;
     private Farmer farmer;
     private GameObject helperPrefab;
-    private Soil soil;
 
     private ItemInfo itemInfo;
 
@@ -26,9 +25,12 @@ public class UseHelper : ItemObjectAction
         //PLAY GAME CREATOR ANIMATION
 
         itemInfo = itemObject.ItemInfo;
-        if (farmer.currentGround != null)
+        if (farmer.interactor != null && farmer.interactor is Soil)
         {
-            Instantiate(helperPrefab, farmer.currentGround.transform.position, farmer.currentGround.transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
+
+            Soil soil = (Soil)farmer.interactor;
+
+            Instantiate(helperPrefab, soil.transform.position, soil.transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
             farmer.RemoveItem(itemInfo);
         }
     }
