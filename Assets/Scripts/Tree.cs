@@ -1,4 +1,5 @@
 ﻿using GameCreator.Behavior;
+using Opsive.UltimateInventorySystem.Core;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -12,7 +13,7 @@ public class Tree : Interactor
     public void Chop()
     {
         hits--;
-        //add 1 wood to inventory
+        AddWood(1);
         if (CheckForFall())
         {
             FallDown();
@@ -21,8 +22,7 @@ public class Tree : Interactor
     public void FallDown()
     {
         Destroy(this.gameObject);
-        //drop wood
-        //add to inventory
+        AddWood(woodAmount);
     }
     public bool CheckForFall()
     {
@@ -31,6 +31,15 @@ public class Tree : Interactor
             readyToFall = true;
         }
         return readyToFall;
+    }
+    public void AddWood(int i)
+    {
+        var myItemDefinition = InventorySystemManager.GetItemDefinition("Wood");
+        var myItem = InventorySystemManager.CreateItem(myItemDefinition);
+        var myItemInfo = new Opsive.UltimateInventorySystem.Core.DataStructures.ItemInfo((1, myItem));
+
+        for(int j = 0; j < i; j++)
+        farmer.inventory.AddItem(myItemInfo);
     }
     public void OnMouseDown()
     {

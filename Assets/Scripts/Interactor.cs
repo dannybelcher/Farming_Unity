@@ -1,11 +1,11 @@
 ﻿using GameCreator.Behavior;
+using Opsive.UltimateInventorySystem.Core.InventoryCollections;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 public class Interactor : MonoBehaviour
 {
     public Farmer farmer;
-
     public float maxDist = 2f;//UPGRADE DISTANCE 
     public void Start()
     {
