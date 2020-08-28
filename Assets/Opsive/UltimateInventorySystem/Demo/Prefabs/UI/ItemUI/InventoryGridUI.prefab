@@ -102,6 +102,7 @@ MonoBehaviour:
   m_BoxDrawerBase: {fileID: 2605533160987024991}
   m_GridEventSystem: {fileID: 2111307983747038581}
   m_Inventory: {fileID: 0}
+  m_ItemUser: {fileID: 0}
   m_DefaultCategory: {fileID: 0}
   m_ItemCategoryTabControl: {fileID: 7662252055466316896}
   m_ItemDescriptionPanel: {fileID: 0}
@@ -182,6 +183,7 @@ MonoBehaviour:
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 0.392}
   m_RaycastTarget: 1
+  m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -235,7 +237,7 @@ MonoBehaviour:
   m_TogglePrefab: {fileID: 2229972416406217185, guid: 9c0e4b3231c03954094f0e4b7e8169d3,
     type: 3}
   m_TabObjects:
-  - {fileID: 11400000, guid: af709a2c720e59949a5398cba38d76ac, type: 2}
+  - {fileID: 11400000, guid: 254f670d711d8054c83e81d0dacdf2d4, type: 2}
   - {fileID: 11400000, guid: f3dd971f03c17d14fa88fef8c52a2a08, type: 2}
   - {fileID: 11400000, guid: 411119d59170d0445967dc7a71b2ae8c, type: 2}
   - {fileID: 11400000, guid: 562a2ab31b39605409dba3c4bb474c3d, type: 2}
@@ -304,6 +306,7 @@ MonoBehaviour:
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
+  m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -422,6 +425,7 @@ MonoBehaviour:
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
+  m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -590,6 +594,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ButtonPrefab: {fileID: 5112677448594458790, guid: 5cf89e16c9d8cf34b858be4a20a34f4a,
     type: 3}
+  m_Content: {fileID: 0}
 --- !u!114 &2605533160987024991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -604,6 +609,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_UseBoxParent: 1
   m_DisableBoxParentImageComponent: 1
+  m_Content: {fileID: 0}
   m_CategoryItemBoxSet: {fileID: 11400000, guid: 7ec55f97d0d4d3a409e8c9baf91cbbf6,
     type: 2}
 --- !u!1001 &146888323909688342
@@ -5806,6 +5812,12 @@ PrefabInstance:
       propertyPath: m_textInfo.wordCount
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2647719331441834610, guid: 9c0e4b3231c03954094f0e4b7e8169d3,
+        type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee,
+        type: 2}
     - target: {fileID: 3232201163558175296, guid: 9c0e4b3231c03954094f0e4b7e8169d3,
         type: 3}
       propertyPath: m_AnchorMin.y

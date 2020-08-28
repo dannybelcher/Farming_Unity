@@ -41,7 +41,6 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay
         /// <param name="select">Should the image be selected?</param>
         public void Select(bool select)
         {
-            //set active red border and increase size slightly
             m_IsSelected = select;
             if (select) {
                 m_Image.sprite = m_IsEquipped ? m_EquippedSelected : m_Selected;
@@ -57,7 +56,6 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay
         public override void SetValue(ItemInfo info)
         {
             if (info.Item == null) {
-
                 Clear();
                 return;
             }
@@ -65,11 +63,12 @@ namespace Opsive.UltimateInventorySystem.UI.BoxDisplay
             if (info.Item.TryGetAttributeValue<bool>(m_EquippedAttributeName, out var isEquipped)) {
                 m_IsEquipped = isEquipped;
             } else {
-                if (info.ItemCollection == null) {
 
+                if (info.ItemCollection == null) {
                     Clear();
                     return;
                 }
+
                 m_IsEquipped = m_EquipmentCollectionID.Compare(info.ItemCollection);
             }
 
