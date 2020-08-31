@@ -9,6 +9,8 @@ TagManager:
   - HoeTrigger
   - WaterTrigger
   - AxeTrigger
+  - PickaxeTrigger
+  - FishingRodTrigger
   layers:
   - Default
   - TransparentFX

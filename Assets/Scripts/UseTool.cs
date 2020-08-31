@@ -24,7 +24,11 @@ public class UseTool : ItemObjectAction
         if (tool.Equals("WateringCan"))
             toolTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
         if (tool.Equals("Axe"))
-            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();
+            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();        
+        if (tool.Equals("Pickaxe"))
+            toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();        
+        if (tool.Equals("FishingRod"))
+            toolTrigger = GameObject.FindGameObjectWithTag("FishingRodTrigger").GetComponent<Trigger>();
 
         if (farmer.interactor != null)
         {
