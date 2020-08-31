@@ -62,6 +62,15 @@ public class UseTool : ItemObjectAction
                     tree.Chop();
                 }
             }
+            if (farmer.interactor is Rock)
+            {
+                Rock rock = (Rock) farmer.interactor;
+
+                if (tool.Equals("Pickaxe"))
+                {
+                    rock.Mine();
+                }
+            }
         }
         toolTrigger.Execute();
     }

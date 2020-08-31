@@ -9,11 +9,10 @@ public class Tree : Interactor
     public int hits;
     public int woodAmount;
     private bool readyToFall = false;
-    //public Item woodtype;
-    public void Chop()
+
+    public void Chop(int i = 1)
     {
-        hits--;
-        AddWood(1);
+        hits = hits - i;
 
         if (CheckForFall())
         {
