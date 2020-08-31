@@ -14,9 +14,11 @@ public class Tree : Interactor
     {
         hits--;
         AddWood(1);
+
         if (CheckForFall())
         {
             FallDown();
+            return;
         }
     }
     public void FallDown()
@@ -40,9 +42,5 @@ public class Tree : Interactor
 
         for(int j = 0; j < i; j++)
         farmer.inventory.AddItem(myItemInfo);
-    }
-    public void OnMouseDown()
-    {
-        Chop();
     }
 }

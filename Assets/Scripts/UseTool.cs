@@ -9,20 +9,23 @@ using UnityEditor;
 
 public class UseTool : ItemObjectAction
 {
-    private Trigger hoeTrigger;
-    private Trigger waterTrigger;
+    private Trigger toolTrigger;
     private Farmer farmer;
     private string tool;
 
-    private bool canUse;
     private void Start()
     {
-        hoeTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
-        //waterTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
+        if (tool.Equals("Hoe"))
+            toolTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
+        if (tool.Equals("WateringCan"))
+            toolTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
+        if (tool.Equals("Axe"))
+            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();
+
         if (farmer.interactor != null)
         {
             farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
@@ -33,18 +36,30 @@ public class UseTool : ItemObjectAction
                 
                 if (tool.Equals("Hoe"))
                 {
-                    soil.TillSoil();
-                    hoeTrigger.Execute();//sets active animation and blocks raycast
+                    if(!soil.isTilled)
+                    {
+                        soil.TillSoil();
+                    }
                 }
                 if (tool.Equals("WateringCan"))
                 {
-                    if (farmer.interactor != null && soil.isTilled && !soil.isWatered)
+                    if (soil.isTilled)
                     {
                         soil.WaterSoil();
                     }
                 }
             }
+            if (farmer.interactor is Tree)
+            {
+                Tree tree = (Tree) farmer.interactor;
+
+                if (tool.Equals("Axe"))
+                {
+                    tree.Chop();
+                }
+            }
         }
+        toolTrigger.Execute();
     }
     public string Tool
     {

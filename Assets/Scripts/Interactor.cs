@@ -24,4 +24,5 @@ public class Interactor : MonoBehaviour
         farmer.interactor = null;
         gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Standard");
     }
+    //on mouse hover show info about item/tree/person
 }

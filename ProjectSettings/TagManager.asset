@@ -8,6 +8,7 @@ TagManager:
   - GroundCheck
   - HoeTrigger
   - WaterTrigger
+  - AxeTrigger
   layers:
   - Default
   - TransparentFX
