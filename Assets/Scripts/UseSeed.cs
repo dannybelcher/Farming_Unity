@@ -10,27 +10,30 @@ using Opsive.UltimateInventorySystem.Core.DataStructures;
 public class UseSeed : ItemObjectAction
 {
     public GameObject[] plantGrowthCycle;
-    //public Trigger trigger;
+    public Trigger toolTrigger;
     private Farmer farmer;
     private ItemInfo itemInfo;
     private void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
+        toolTrigger = GameObject.FindGameObjectWithTag("SeedTrigger").GetComponent<Trigger>();
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
-        //PLAY GAME CREATOR ANIMATION
-
-        farmer.plantGrowthCycle = PlantGrowthCycle;
+        farmer.plantGrowthCycle = plantGrowthCycle;
         itemInfo = itemObject.ItemInfo;
         if (farmer.interactor is Soil)
         {
-            Soil soil = (Soil)farmer.interactor;
+            farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
 
-            if (farmer.interactor != null && !soil.hasPlant && soil.isTilled)
+            Soil soil = (Soil) farmer.interactor;
+
+            if (!soil.hasPlant && soil.isTilled)
             {
                 soil.PlantSoil();
                 farmer.RemoveItem(itemInfo);
+
+                toolTrigger.Execute();
             }
         }
             farmer.plantGrowthCycle = null;

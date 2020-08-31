@@ -11,6 +11,7 @@ TagManager:
   - AxeTrigger
   - PickaxeTrigger
   - FishingRodTrigger
+  - SeedTrigger
   layers:
   - Default
   - TransparentFX

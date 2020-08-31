@@ -16,7 +16,9 @@ public class Interactor : MonoBehaviour
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
             farmer.interactor = this;
-            gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Self-Illumin/Outlined Diffuse");
+            gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Outlined/UltimateOutline");
+            gameObject.GetComponent<Renderer>().sharedMaterial.SetColor("_FirstOutlineColor", Color.cyan);
+            gameObject.GetComponent<Renderer>().sharedMaterial.SetColor("_SecondOutlineColor", Color.cyan);
         }
     }
     public void OnMouseExit()
