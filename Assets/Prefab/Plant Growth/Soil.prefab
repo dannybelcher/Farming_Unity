@@ -43,6 +43,7 @@ GameObject:
   - component: {fileID: 3386246885620937425}
   - component: {fileID: 6556345972165035940}
   - component: {fileID: 7726864447347626506}
+  - component: {fileID: 823612601568429161}
   m_Layer: 0
   m_Name: Soil
   m_TagString: Untagged
@@ -139,6 +140,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   farmer: {fileID: 0}
+  maxDist: 2
   plantGrowthCycle: []
   currentPlant: {fileID: 0}
   defaultMat: {fileID: 2100000, guid: 269cfe80eb45cf74786b86b3cc6da5bd, type: 2}
@@ -149,3 +151,19 @@ MonoBehaviour:
   isWatered: 0
   isDone: 0
   plantSpot: {fileID: 2875132087739192274}
+--- !u!114 &823612601568429161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1145320503218922924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf3575480402db40813e763382412fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  color: 0
+  eraseRenderer: 0
+  originalLayer: 0
+  originalMaterials: []

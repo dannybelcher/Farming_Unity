@@ -1,4 +1,5 @@
-﻿using GameCreator.Behavior;
+﻿using cakeslice;
+using GameCreator.Behavior;
 using Opsive.UltimateInventorySystem.Core.InventoryCollections;
 using System.Collections;
 using System.Collections.Generic;
@@ -10,21 +11,20 @@ public class Interactor : MonoBehaviour
     public void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
+                gameObject.GetComponent<Outline>().enabled = false;
     }
     public void OnMouseOver()
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
             farmer.interactor = this;
-            gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Outlined/UltimateOutline");
-            gameObject.GetComponent<Renderer>().sharedMaterial.SetColor("_FirstOutlineColor", Color.cyan);
-            gameObject.GetComponent<Renderer>().sharedMaterial.SetColor("_SecondOutlineColor", Color.cyan);
+            gameObject.GetComponent<Outline>().enabled = true;
         }
     }
     public void OnMouseExit()
     {
         farmer.interactor = null;
-        gameObject.GetComponent<Renderer>().material.shader = Shader.Find("Standard");
+        gameObject.GetComponent<Outline>().enabled = false;
     }
     //on mouse hover show info about item/tree/person
 }
