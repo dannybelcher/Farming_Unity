@@ -12,6 +12,8 @@ TagManager:
   - PickaxeTrigger
   - FishingRodTrigger
   - SeedTrigger
+  - Rock
+  - Tree
   layers:
   - Default
   - TransparentFX
