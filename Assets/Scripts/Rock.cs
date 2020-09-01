@@ -22,7 +22,8 @@ public class Rock : Interactor
     }
     public void BreakRock()
     {
-        Destroy(this.gameObject);
+        transform.Translate(Vector3.down * 100);
+        Destroy(gameObject);
         AddWood(rockAmount);
     }
     public bool CheckForBreak()
