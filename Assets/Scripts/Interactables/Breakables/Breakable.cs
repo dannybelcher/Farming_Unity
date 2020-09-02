@@ -1,30 +1,31 @@
-﻿using GameCreator.Behavior;
-using Opsive.UltimateInventorySystem.Core;
+﻿using Opsive.UltimateInventorySystem.Core;
 using System.Collections;
 using System.Collections.Generic;
+using System.Net.NetworkInformation;
 using UnityEngine;
 
-public class Rock : Interactor
+public class Breakable : Interactor
 {
+    public int toolLevel;
     public int hits;
-    public int rockAmount;
+    public int itemAmount;
+    public string item;
     private bool readyToBreak = false;
 
-    public void Mine(int i = 1)
+    public void Hit(int i)
     {
         hits = hits - i;
 
         if (CheckForBreak())
         {
-            BreakRock();
+            Break();
             return;
         }
     }
-    public void BreakRock()
+    public void Break()
     {
-        transform.Translate(Vector3.down * 100);
-        Destroy(gameObject);
-        AddWood(rockAmount);
+        Destroy(this.gameObject);
+        AddItem(this.item, itemAmount);
     }
     public bool CheckForBreak()
     {
@@ -34,13 +35,13 @@ public class Rock : Interactor
         }
         return readyToBreak;
     }
-    public void AddWood(int i)
+    public void AddItem(string itemName, int i)
     {
-        var myItemDefinition = InventorySystemManager.GetItemDefinition("Stone");
+        var myItemDefinition = InventorySystemManager.GetItemDefinition(itemName);
         var myItem = InventorySystemManager.CreateItem(myItemDefinition);
         var myItemInfo = new Opsive.UltimateInventorySystem.Core.DataStructures.ItemInfo((1, myItem));
 
-        for(int j = 0; j < i; j++)
-        farmer.inventory.AddItem(myItemInfo);
+        for (int j = 0; j < i; j++)
+            farmer.inventory.AddItem(myItemInfo);
     }
 }

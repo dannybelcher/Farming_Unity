@@ -12,7 +12,7 @@ public class UseTool : ItemObjectAction
     private Trigger toolTrigger;
     private Farmer farmer;
     private string tool;
-
+    private int toolLevel;
     private void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
@@ -59,7 +59,7 @@ public class UseTool : ItemObjectAction
 
                 if (tool.Equals("Axe"))
                 {
-                    tree.Chop();
+                    tree.Hit(1);
                 }
             }
             if (farmer.interactor is Rock)
@@ -68,7 +68,7 @@ public class UseTool : ItemObjectAction
 
                 if (tool.Equals("Pickaxe"))
                 {
-                    rock.Mine();
+                    rock.Hit(1);
                 }
             }
         }
@@ -78,5 +78,10 @@ public class UseTool : ItemObjectAction
     {
         get => tool;
         set => tool = value;
+    }
+    public int ToolLevel
+    {
+        get => toolLevel;
+        set => toolLevel = value;
     }
 }
