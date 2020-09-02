@@ -6,7 +6,7 @@ using UnityEngine;
 
 public class Breakable : Interactor
 {
-    public int toolLevel;
+    public int level;
     public int hits;
     public int itemAmount;
     public string item;
