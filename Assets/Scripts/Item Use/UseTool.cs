@@ -59,7 +59,10 @@ public class UseTool : ItemObjectAction
 
                 if (tool.Equals("Axe"))
                 {
-                    tree.Hit(1);
+                    if (toolLevel >= tree.level)
+                    {
+                        tree.Hit(1);
+                    }
                 }
             }
             if (farmer.interactor is Rock)
@@ -68,7 +71,10 @@ public class UseTool : ItemObjectAction
 
                 if (tool.Equals("Pickaxe"))
                 {
-                    rock.Hit(1);
+                    if (toolLevel >= rock.level)
+                    {
+                        rock.Hit(1);
+                    }
                 }
             }
         }
