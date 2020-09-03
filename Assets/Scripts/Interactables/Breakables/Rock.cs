@@ -10,6 +10,7 @@ public class Rock : Breakable
     {
         base.Start();
         level = 1;
+        toolType = "Pickaxe";
         item = "Stone";
     }
 }

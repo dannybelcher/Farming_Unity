@@ -10,6 +10,7 @@ public class Tree : Breakable
     {
         base.Start();
         level = 1;
+        toolType = "Axe";
         item = "Wood";
     }
 }
