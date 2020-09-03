@@ -24,7 +24,7 @@ public abstract class Interactor : MonoBehaviour
         gameObject.GetComponent<Outline>().enabled = false;
 
     }
-    public void OnMouseOver()
+    public void OnMouseEnter()
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist && canBeOutlined)
         {
