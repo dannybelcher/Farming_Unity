@@ -5,7 +5,7 @@ using Opsive.UltimateInventorySystem.Core.InventoryCollections;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-public class Interactor : MonoBehaviour
+public abstract class Interactor : MonoBehaviour
 {
     public Farmer farmer;
     public float maxDist = 2f;//UPGRADE DISTANCE 
@@ -14,8 +14,15 @@ public class Interactor : MonoBehaviour
     public void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
-                gameObject.GetComponent<Outline>().enabled = false;
         canBeOutlined = true;
+
+        if (!gameObject.GetComponent<Outline>())
+        {
+            gameObject.AddComponent<Outline>();
+        }
+
+        gameObject.GetComponent<Outline>().enabled = false;
+
     }
     public void OnMouseOver()
     {
@@ -30,5 +37,7 @@ public class Interactor : MonoBehaviour
         farmer.interactor = null;
         gameObject.GetComponent<Outline>().enabled = false;
     }
+    public abstract void OnMouseDown();
+
     //on mouse hover show info about item/tree/person
 }
