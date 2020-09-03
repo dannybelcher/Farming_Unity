@@ -16,26 +16,18 @@ public abstract class Interactor : MonoBehaviour
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
         canBeOutlined = true;
 
-        if (!gameObject.GetComponent<Outline>())
-        {
-            gameObject.AddComponent<Outline>();
-        }
-
-        gameObject.GetComponent<Outline>().enabled = false;
-
     }
     public void OnMouseEnter()
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist && canBeOutlined)
         {
             farmer.interactor = this;
-            gameObject.GetComponent<Outline>().enabled = true;
+            this.GetComponent<Renderer>().material.color = Color.yellow;
         }
     }
     public void OnMouseExit()
     {
         farmer.interactor = null;
-        gameObject.GetComponent<Outline>().enabled = false;
     }
     public abstract void OnMouseDown();
 
