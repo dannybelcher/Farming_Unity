@@ -9,7 +9,8 @@ public class Tree : Breakable
     private void Start()
     {
         base.Start();
-        level = 1;
+        toolType = "Axe";
         item = "Wood";
+        level = 1;
     }
 }

@@ -8,6 +8,7 @@ public class Breakable : Interactor
 {
     public int level;
     public int hits;
+    public string toolType;
     public int itemAmount;
     public string item;
     private bool readyToBreak = false;
@@ -44,4 +45,17 @@ public class Breakable : Interactor
         for (int j = 0; j < i; j++)
             farmer.inventory.AddItem(myItemInfo);
     }
+<<<<<<< Updated upstream
+=======
+    public override void OnMouseDown()
+    {
+        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
+        {
+            if (farmer.currentTool == toolType)
+            {
+                Hit(1);
+            }
+        }
+    }
+>>>>>>> Stashed changes
 }

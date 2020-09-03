@@ -5,21 +5,21 @@ using UnityEngine;
 public class Farmer : MonoBehaviour
 {
     public Interactor interactor;
-    //tree class
-    //rock class
-
     public Inventory inventory;
 
     public GameObject[] plantGrowthCycle;
 
-    public Animator anim;
-    public AnimationClip hoeClip;
-    public AnimationClip waterClip;
+    public float interactionDistance = 2f;
 
+    public string currentTool;
 
     private void Start()
     {
         inventory = GetComponentInChildren<Inventory>();
+    }
+    private void Update()
+    {
+        Debug.Log(currentTool);
     }
     public void RemoveItem(ItemInfo itemInfo)
     {
@@ -38,5 +38,6 @@ public class Farmer : MonoBehaviour
     private void ResetValues()
     {
         plantGrowthCycle = null;
+        currentTool = null;
     }
 }
