@@ -44,4 +44,11 @@ public class Breakable : Interactor
         for (int j = 0; j < i; j++)
             farmer.inventory.AddItem(myItemInfo);
     }
+    public override void OnMouseDown()
+    {
+        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
+        {
+            Hit(1);
+        }
+    }
 }

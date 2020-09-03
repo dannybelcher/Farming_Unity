@@ -71,7 +71,7 @@ public class Soil : Interactor
         if (hasPlant && isWatered && !isDone)
         {
             Destroy(currentPlant);
-            currentPlant = Instantiate(getNextPlant(), plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
+            currentPlant = Instantiate(GetNextPlant(), plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
         }
 
         isWatered = false;
@@ -82,7 +82,7 @@ public class Soil : Interactor
             gameObject.GetComponent<Renderer>().material = defaultMat;
 
     }
-    public GameObject getNextPlant()
+    public GameObject GetNextPlant()
     {
         if (!isDone)
         {
@@ -100,5 +100,9 @@ public class Soil : Interactor
             }
         }
         return isDone;
+    }
+    public override void OnMouseDown()
+    {
+        
     }
 }
