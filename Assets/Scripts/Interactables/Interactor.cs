@@ -22,12 +22,15 @@ public abstract class Interactor : MonoBehaviour
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist && canBeOutlined)
         {
             farmer.interactor = this;
-            this.GetComponent<Renderer>().material.color = Color.yellow;
+
+            GetComponent<Renderer>().material.color = Color.yellow;
         }
     }
     public void OnMouseExit()
     {
         farmer.interactor = null;
+
+        GetComponent<Renderer>().material.color = Color.white;
     }
     public abstract void OnMouseDown();
 
