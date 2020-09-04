@@ -9,9 +9,9 @@ public class Soil : Interactor
     public GameObject[] plantGrowthCycle;
     public GameObject currentPlant;
 
-    public Material defaultMat;
-    public Material tilledMat;
-    public Material wateredMat;
+    public Texture2D defaultTexture;
+    public Texture2D tilledTexture;
+    public Texture2D wateredTexture;
 
     public bool hasPlant;
     public bool isTilled;
@@ -29,7 +29,7 @@ public class Soil : Interactor
         isWatered = false;
         isDone = false;
 
-        this.gameObject.GetComponent<Renderer>().material = defaultMat;
+        this.gameObject.GetComponent<Renderer>().material.mainTexture = defaultTexture;
     }
     private void Update()
     {
@@ -43,7 +43,7 @@ public class Soil : Interactor
         if (!isTilled)
         {
             isTilled = true;
-            this.gameObject.GetComponent<Renderer>().material = tilledMat;
+            this.gameObject.GetComponent<Renderer>().material.mainTexture = tilledTexture;
         }
     }
     public void PlantSoil()
@@ -61,14 +61,15 @@ public class Soil : Interactor
     }
     public void WaterSoil()
     {
+        if(!isWatered && isTilled)
+        {
         isWatered = true;
-        this.gameObject.GetComponent<Renderer>().material = wateredMat;
+        this.gameObject.GetComponent<Renderer>().material.mainTexture = wateredTexture;
+        }
     }
     public void GrowSoil()
     {
-        CheckForDone();
-
-        if (hasPlant && isWatered && !isDone)
+        if (hasPlant && isWatered && !CheckForDone())
         {
             Destroy(currentPlant);
             currentPlant = Instantiate(GetNextPlant(), plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
@@ -76,11 +77,14 @@ public class Soil : Interactor
 
         isWatered = false;
 
-        if(isTilled)
-            gameObject.GetComponent<Renderer>().material = tilledMat;
+        if (isTilled)
+        {
+            gameObject.GetComponent<Renderer>().material.mainTexture = tilledTexture;
+        }
         else
-            gameObject.GetComponent<Renderer>().material = defaultMat;
-
+        {
+            gameObject.GetComponent<Renderer>().material.mainTexture = defaultTexture;
+        }
     }
     public GameObject GetNextPlant()
     {
@@ -103,6 +107,21 @@ public class Soil : Interactor
     }
     public override void OnMouseDown()
     {
-        
+        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
+        {
+            switch (farmer.currentItem)
+            {
+                case "Hoe":
+                    TillSoil();
+                    break;
+
+                case "WateringCan":
+                    WaterSoil();
+                    break;
+
+                default:
+                    break;
+            }
+        }
     }
 }

@@ -49,7 +49,7 @@ public class Breakable : Interactor
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
-            if (toolType.Contains(farmer.currentTool))
+            if (toolType.Contains(farmer.currentItem))
             {
                 if (farmer.toolLevel >= level)
                 {

@@ -10,7 +10,7 @@ public class Farmer : MonoBehaviour
     public GameObject[] plantGrowthCycle;
 
     public float interactionDist;
-    public string currentTool;
+    public string currentItem;
     public int toolLevel;
     private void Start()
     {
@@ -33,6 +33,6 @@ public class Farmer : MonoBehaviour
     private void ResetValues()
     {
         plantGrowthCycle = null;
-        currentTool = null;
+        currentItem = null;
     }
 }

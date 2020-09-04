@@ -18,7 +18,7 @@ public class UseTool : ItemObjectAction
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
-        tool = farmer.currentTool;
+        tool = farmer.currentItem;
 
         if (tool.Equals("Hoe"))
             toolTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
@@ -35,8 +35,8 @@ public class UseTool : ItemObjectAction
     }
     public string Tool
     {
-        get => farmer.currentTool;
-        set => farmer.currentTool = value;
+        get => farmer.currentItem;
+        set => farmer.currentItem = value;
     }
     public int ToolLevel
     {
