@@ -8,7 +8,7 @@ public class Breakable : Interactor
 {
     public int level;
     public int hits;
-    public string toolType;
+    public List<string> toolType;
     public int itemAmount;
     public string item;
     private bool readyToBreak = false;
@@ -49,7 +49,7 @@ public class Breakable : Interactor
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
-            if (farmer.currentTool.Equals(toolType))
+            if (toolType.Contains(farmer.currentTool))
             {
                 if (farmer.toolLevel >= level)
                 {
