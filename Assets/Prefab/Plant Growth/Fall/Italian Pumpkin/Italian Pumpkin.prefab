@@ -1,0 +1,336 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8813406226464655566
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8813406226464655567}
+  m_Layer: 0
+  m_Name: Italian Pumpkin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8813406226464655567
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8813406226464655566}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -12.4, y: -9.196854, z: 15.22}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8809349459496135988}
+  - {fileID: 8817823234409273743}
+  - {fileID: 8817729327059408495}
+  - {fileID: 8817750517962053456}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6142357789898824598
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 8813406226464655567}
+    m_Modifications:
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.417
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3420473279551268785, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+        type: 3}
+      propertyPath: m_Name
+      value: ItalianPumpkin3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 84325d590f9ea574eaff2f115f3fa2d7, type: 3}
+--- !u!4 &8817729327059408495 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3413965767491603961, guid: 84325d590f9ea574eaff2f115f3fa2d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 6142357789898824598}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7825293588145552377
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 8813406226464655567}
+    m_Modifications:
+    - target: {fileID: 1644604453816384563, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_Name
+      value: ItalianPumpkin1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.425
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2afd2ffc619ab464c929aba88f3f29ec, type: 3}
+--- !u!4 &8809349459496135988 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1646100462619154125, guid: 2afd2ffc619ab464c929aba88f3f29ec,
+    type: 3}
+  m_PrefabInstance: {fileID: 7825293588145552377}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8440711947509066037
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 8813406226464655567}
+    m_Modifications:
+    - target: {fileID: 1110892283163149734, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_Name
+      value: ItalianPumpkin2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 54f66a1386a83504388b47ba9c1fb125, type: 3}
+--- !u!4 &8817823234409273743 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1115869375418265786, guid: 54f66a1386a83504388b47ba9c1fb125,
+    type: 3}
+  m_PrefabInstance: {fileID: 8440711947509066037}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8917068225471430130
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 8813406226464655567}
+    m_Modifications:
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.866
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 140808778930746702, guid: ea9e418c394c4fc42829407b1bcda479,
+        type: 3}
+      propertyPath: m_Name
+      value: ItalianPumpkinF
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ea9e418c394c4fc42829407b1bcda479, type: 3}
+--- !u!4 &8817750517962053456 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 135454536243391138, guid: ea9e418c394c4fc42829407b1bcda479,
+    type: 3}
+  m_PrefabInstance: {fileID: 8917068225471430130}
+  m_PrefabAsset: {fileID: 0}

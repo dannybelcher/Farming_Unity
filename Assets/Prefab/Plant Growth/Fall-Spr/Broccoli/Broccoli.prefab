@@ -1,0 +1,336 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7031054285165237230
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7031054285165237231}
+  m_Layer: 0
+  m_Name: Broccoli
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7031054285165237231
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7031054285165237230}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.09, y: 6.56555, z: 1.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 7026274669792255482}
+  - {fileID: 7033834490583584020}
+  - {fileID: 7026242344003866837}
+  - {fileID: 7033829002667231606}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1237555215886258963
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 7031054285165237231}
+    m_Modifications:
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.825
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8123310050584886741, guid: eb01dfe1364d4f4479408c31f5be4235,
+        type: 3}
+      propertyPath: m_Name
+      value: SM_Prop_Broccoli_01_S
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: eb01dfe1364d4f4479408c31f5be4235, type: 3}
+--- !u!4 &7026274669792255482 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8119702591423631081, guid: eb01dfe1364d4f4479408c31f5be4235,
+    type: 3}
+  m_PrefabInstance: {fileID: 1237555215886258963}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3216944307904059157
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 7031054285165237231}
+    m_Modifications:
+    - target: {fileID: 5562342810887923691, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_Name
+      value: SM_Prop_Broccoli_01_M
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.294
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 616a2c2bc03bd3a4bb2ccd27619e203b, type: 3}
+--- !u!4 &7033834490583584020 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5564710803006167553, guid: 616a2c2bc03bd3a4bb2ccd27619e203b,
+    type: 3}
+  m_PrefabInstance: {fileID: 3216944307904059157}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5843546751321666108
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 7031054285165237231}
+    m_Modifications:
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.006
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3499175852390100776, guid: ea3e4a3a1c210ba48917217d368c24a4,
+        type: 3}
+      propertyPath: m_Name
+      value: SM_Prop_Broccoli_01
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ea3e4a3a1c210ba48917217d368c24a4, type: 3}
+--- !u!4 &7033829002667231606 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3496302911820430154, guid: ea3e4a3a1c210ba48917217d368c24a4,
+    type: 3}
+  m_PrefabInstance: {fileID: 5843546751321666108}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8170093086262435438
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 7031054285165237231}
+    m_Modifications:
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.315
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1221245525633675081, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+        type: 3}
+      propertyPath: m_Name
+      value: SM_Prop_Broccoli_01_L
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b4345105ea58b9d41b48f3c6f93a63c3, type: 3}
+--- !u!4 &7026242344003866837 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1216036154527485627, guid: b4345105ea58b9d41b48f3c6f93a63c3,
+    type: 3}
+  m_PrefabInstance: {fileID: 8170093086262435438}
+  m_PrefabAsset: {fileID: 0}

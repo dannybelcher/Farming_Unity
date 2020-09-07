@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ac5fa5da8102b468a92c21620db0d0, type: 3}
+  m_Name: Fancy Pumpkin Seeds
+  m_EditorClassIdentifier: 
+  m_ID: 3255206580
+  m_Category: {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
+  m_Parent: {fileID: 0}
+  m_ChildrenData:
+    m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemDefinition,
+      Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+    m_ValueHashes: 4c1e4f8ec2330064
+    m_ValuePositions: 0000000004000000
+    m_Values: 0000000000000000
+    m_UnityObjects: []
+    m_Version: 3.1
+  m_ItemDefinitionAttributeCollection:
+    m_AttributeCollectionData:
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.Sprite,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4aaf0255e0f3d4ee4c
+      m_ValuePositions: 0000000004000000050000000500000009000000090000000d00000011000000
+      m_Values: 49636f6e01010000002480268e0000000001000000
+      m_UnityObjects:
+      - {fileID: 21300000, guid: aa18b9d3d961b7848b968699fc241694, type: 3}
+      - {fileID: 21300000, guid: aa18b9d3d961b7848b968699fc241694, type: 3}
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a95fdf7a7d9cf9114
+      m_ValuePositions: 000000000b0000000c0000000c00000010000000100000001400000014000000
+      m_Values: 4465736372697074696f6e01000000002a38220754686973204974656d204465736372697074696f6e206973206d697373696e672c20706c6561736520616464206974
+      m_UnityObjects: []
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
+      m_ValuePositions: 000000000c0000000d0000000d00000011000000110000001500000019000000
+      m_Values: 5069636b75705072656661620100000000166f306cffffffff00000000
+      m_UnityObjects:
+      - {fileID: 1394257913490840763, guid: 427be4eadd7d3fd4e960c2790ba78d6b, type: 3}
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
+      m_ValuePositions: 000000000f00000010000000100000001400000014000000180000001c000000
+      m_Values: 45717569706d656e7450726566616201000000007c54bd72ffffffff00000000
+      m_UnityObjects:
+      - {fileID: 6029448393796615160, guid: e8004ba0179adf64cabd3c47b33354f3, type: 3}
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Int32,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a424b280f861dc27b
+      m_ValuePositions: 00000000090000000a0000000a0000000e0000000e0000001200000016000000
+      m_Values: 536c6f74436f756e740100000000afcda0480000000000000000
+      m_UnityObjects: []
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
+      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d000000
+      m_Values: 557361626c654974656d5072656661620100000000f95fd5deffffffff00000000
+      m_UnityObjects:
+      - {fileID: 6485169243707545675, guid: 934fff8f997415e438f6737272452569, type: 3}
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject[],
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a5d867a597d99d0efe8a7d0ef5ba4d0efd6a2d0efa15814c6c5ebe1b438ece1b4abeee1b41eefe1b4
+      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d0000002100000025000000290000002d0000003100000035000000390000003d000000
+      m_Values: 506c616e7447726f7774684379636c650101000000eac3f2b104000000000000000100000002000000030000000400000004000000050000000600000007000000
+      m_UnityObjects:
+      - {fileID: 1644604453816384563, guid: 2afd2ffc619ab464c929aba88f3f29ec, type: 3}
+      - {fileID: 1110892283163149734, guid: 54f66a1386a83504388b47ba9c1fb125, type: 3}
+      - {fileID: 3420473279551268785, guid: 84325d590f9ea574eaff2f115f3fa2d7, type: 3}
+      - {fileID: 140808778930746702, guid: ea9e418c394c4fc42829407b1bcda479, type: 3}
+      - {fileID: 1644604453816384563, guid: 2afd2ffc619ab464c929aba88f3f29ec, type: 3}
+      - {fileID: 1110892283163149734, guid: 54f66a1386a83504388b47ba9c1fb125, type: 3}
+      - {fileID: 3420473279551268785, guid: 84325d590f9ea574eaff2f115f3fa2d7, type: 3}
+      - {fileID: 140808778930746702, guid: ea9e418c394c4fc42829407b1bcda479, type: 3}
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
+        Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
+      m_Values: 50726963650100000000522b7299
+      m_UnityObjects: []
+      m_Version: 3.1
+  m_DefaultItem:
+    m_ID: 714548475
+    m_Name: Fancy Pumpkin Seeds
+    m_ItemDefinitionID: 3255206580
+    m_ItemDefinition: {fileID: 11400000}
+    m_ItemAttributeCollection:
+      m_AttributeCollectionData:
+      - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Core.DataStructures.ItemAmounts,
+          Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+        m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a6a0d9940aedf32ad8165a285
+        m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000000e000000
+        m_Values: 536c6f7473010000000076e59f4e00000000
+        m_UnityObjects: []
+        m_Version: 3.1
+  m_EditorIcon: {fileID: 0}
