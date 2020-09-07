@@ -46,16 +46,29 @@ MonoBehaviour:
   - {fileID: 11400000, guid: e47303316b77912499405d36edb0f18a, type: 2}
   - {fileID: 11400000, guid: 6e158198a864cfd4ab8c503a78cbe209, type: 2}
   - {fileID: 11400000, guid: 98678338a878f6240a0716cf80bd167c, type: 2}
-  - {fileID: 11400000, guid: 6c3e633a1020f154f8054992fdde451e, type: 2}
-  - {fileID: 11400000, guid: 6333ca26a7e983e4f83683b9c0db9792, type: 2}
   - {fileID: 11400000, guid: edd0a7a2253df8044b54cfef0f00052e, type: 2}
   - {fileID: 11400000, guid: 73c3f09d884f8e240ad2643423270da4, type: 2}
   - {fileID: 11400000, guid: 87443090e3030fa499258aa4a6cd2073, type: 2}
   - {fileID: 11400000, guid: d922a004180f51f4d95a40da0c65b4d3, type: 2}
+  - {fileID: 11400000, guid: 198c70983ee27834e989b76fb84d4656, type: 2}
+  - {fileID: 11400000, guid: d746a68569d64f546ac557a8cd554637, type: 2}
+  - {fileID: 11400000, guid: 7381eee7c5c46ec458a4d29164ddddb3, type: 2}
+  - {fileID: 11400000, guid: e18926d872d06a449a9b780f50fdf3a7, type: 2}
+  - {fileID: 11400000, guid: 5cd50b2aebc34b448bc97f12c2a634a8, type: 2}
+  - {fileID: 11400000, guid: 568e485856752ce418f77a1f65deeeca, type: 2}
+  - {fileID: 11400000, guid: fb159acfb435f4e44823f528b09e919d, type: 2}
+  - {fileID: 11400000, guid: 7631a29185da8354fa5729b90f0b3650, type: 2}
+  - {fileID: 11400000, guid: 52c9273adda885d47ac64cf24846074f, type: 2}
+  - {fileID: 11400000, guid: df321affa4997744a8145f6f46b301c0, type: 2}
+  - {fileID: 11400000, guid: 7f2cf98b09460c44e8c2cdd9a6f8561f, type: 2}
+  - {fileID: 11400000, guid: b8a5e6bd306558a419276fe6d94c711c, type: 2}
+  - {fileID: 11400000, guid: 12a6061c16e49024baf3ecaa3945d9b9, type: 2}
+  - {fileID: 11400000, guid: c3f2f02a24006ef48b78677c9e436bda, type: 2}
+  - {fileID: 11400000, guid: 34f2e73633fb61c4187b2787fb355ef4, type: 2}
+  - {fileID: 11400000, guid: 36e2fb6034aa140418dd65e40b551d20, type: 2}
   m_Currencies:
   - {fileID: 11400000, guid: ba30760a7f0292d4baf9e3f40863d4a4, type: 2}
-  m_CraftingRecipes:
-  - {fileID: 11400000, guid: 2cfccf77b73d4dc489312734b0cfb060, type: 2}
+  m_CraftingRecipes: []
   m_CraftingCategories:
   - {fileID: 11400000, guid: cc26caf2f27eea7468393d19d008eb2b, type: 2}
   - {fileID: 11400000, guid: 5ed79e44ead63964881bbd6b8367228d, type: 2}

@@ -88,8 +88,9 @@ MonoBehaviour:
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
       m_ValuePositions: 000000000f00000010000000100000001400000014000000180000001c000000
-      m_Values: 45717569706d656e745072656661620100000000541e2f5fffffffffffffffff
-      m_UnityObjects: []
+      m_Values: 45717569706d656e745072656661620100000000541e2f5fffffffff00000000
+      m_UnityObjects:
+      - {fileID: 6029448393796615160, guid: e8004ba0179adf64cabd3c47b33354f3, type: 3}
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Int32,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
@@ -107,9 +108,9 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79e
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e00000012000000
-      m_Values: 507269636501000000003c23473900000000
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
+      m_Values: 50726963650100000000522b7299
       m_UnityObjects: []
       m_Version: 3.1
   m_RequiredItemAttributes:
