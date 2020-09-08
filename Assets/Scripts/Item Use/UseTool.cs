@@ -36,8 +36,12 @@ public class UseTool : ItemObjectAction
 
         toolTrigger.Execute();
 <<<<<<< HEAD
+<<<<<<< HEAD
     } 
 
+=======
+    }
+>>>>>>> parent of 626dd8cb... fix plantable objects
 =======
     }
 >>>>>>> parent of 626dd8cb... fix plantable objects
