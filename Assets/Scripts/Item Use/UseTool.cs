@@ -15,6 +15,7 @@ public class UseTool : ItemObjectAction
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
         tool = farmer.currentItem;
+        farmer.currentItemInfo = itemObject.ItemInfo;
 
         if (tool.Equals("Hoe"))
             toolTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
@@ -26,9 +27,11 @@ public class UseTool : ItemObjectAction
             toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();
         if (tool.Equals("FishingRod"))
             toolTrigger = GameObject.FindGameObjectWithTag("FishingRodTrigger").GetComponent<Trigger>();
+        if(tool.Equals("Seed"))
+            toolTrigger = GameObject.FindGameObjectWithTag("SeedTrigger").GetComponent<Trigger>();
 
         toolTrigger.Execute();
-    }
+    } 
 
     public string Tool
     {
@@ -39,5 +42,10 @@ public class UseTool : ItemObjectAction
     {
         get => farmer.toolLevel;
         set => farmer.toolLevel = value;
+    }
+    public GameObject[] PlantGrowthCycle
+    {
+        get => farmer.plantGrowthCycle;
+        set => farmer.plantGrowthCycle = value;
     }
 }
