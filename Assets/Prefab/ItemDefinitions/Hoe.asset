@@ -89,9 +89,9 @@ MonoBehaviour:
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
         Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d3281651b554459e79ef550e43b
-      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e0000001200000012000000
-      m_Values: 50726963650100000000522b72990000000000000000
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a00874d324459e79e
+      m_ValuePositions: 000000000500000006000000060000000a0000000a0000000e0000000e000000
+      m_Values: 50726963650100000000522b7299
       m_UnityObjects: []
       m_Version: 3.1
   m_DefaultItem:
