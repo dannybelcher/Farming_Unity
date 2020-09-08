@@ -119,6 +119,10 @@ public class Soil : Interactor
                     WaterSoil();
                     break;
 
+                case "Seed":
+                    PlantSoil();
+                    break;
+
                 default:
                     break;
             }

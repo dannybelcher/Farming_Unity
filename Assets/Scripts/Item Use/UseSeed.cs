@@ -12,7 +12,6 @@ public class UseSeed : ItemObjectAction
     public GameObject[] plantGrowthCycle;
     public Trigger toolTrigger;
     private Farmer farmer;
-    private ItemInfo itemInfo;
     private void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
@@ -20,28 +19,12 @@ public class UseSeed : ItemObjectAction
     }
     public override void Use(ItemObject itemObject, IItemObjectHandler itemObjectHandler)
     {
-        farmer.plantGrowthCycle = plantGrowthCycle;
-        itemInfo = itemObject.ItemInfo;
-        if (farmer.interactor is Soil)
-        {
-            farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
-
-            Soil soil = (Soil)farmer.interactor;
-
-            if (!soil.hasPlant && soil.isTilled)
-            {
-                soil.PlantSoil();
-                farmer.RemoveItem(itemInfo);
-
-                toolTrigger.Execute();
-            }
-        }
-        farmer.plantGrowthCycle = null;
+        toolTrigger.Execute();
     }
 
     public GameObject[] PlantGrowthCycle
     {
-        get => plantGrowthCycle;
-        set => plantGrowthCycle = value;
+        get => farmer.plantGrowthCycle;
+        set => farmer.plantGrowthCycle = value;
     }
 }

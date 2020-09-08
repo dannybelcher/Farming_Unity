@@ -20,8 +20,31 @@ public class Farmer : MonoBehaviour
     {
         ItemSlotCollection equipped = (ItemSlotCollection)inventory.GetItemCollection("Equipped");
 
-        if(equipped.GetItemAtSlot(0) != null)
-        currentItem = equipped.GetItemAtSlot(0).name;
+        if (equipped.GetItemAtSlot(0) != null)
+        {
+            string itemName = equipped.GetItemAtSlot(0).name;
+
+            if (itemName.Contains("Hoe"))
+            {
+                currentItem = "Hoe";
+            }
+            if (itemName.Contains("Axe"))
+            {
+                currentItem = "Axe";
+            }
+            if (itemName.Contains("Watering Can"))
+            {
+                currentItem = "WateringCan";
+            }
+            if (itemName.Contains("Pickaxe"))
+            {
+                currentItem = "Pickaxe";
+            }
+            if (itemName.Contains("Seeds"))
+            {
+                currentItem = "Seed";
+            }
+        }
     }
     public void RemoveItem(ItemInfo itemInfo)
     {
