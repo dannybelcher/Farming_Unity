@@ -11,9 +11,6 @@ public class Farmer : MonoBehaviour
 
     public float interactionDist;
     public string currentItem;
-
-    public ItemInfo currentItemInfo;
-
     public int toolLevel;
     private void Start()
     {

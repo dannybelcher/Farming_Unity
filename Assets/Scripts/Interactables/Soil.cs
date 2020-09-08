@@ -54,11 +54,9 @@ public class Soil : Interactor
             currentGrowthIndex = 0;
 
             this.plantGrowthCycle = farmer.plantGrowthCycle;
-            currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot);
+            currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
 
             hasPlant = true;
-
-            farmer.RemoveItem(farmer.currentItemInfo);
         }
     }
     public void WaterSoil()
@@ -74,7 +72,7 @@ public class Soil : Interactor
         if (hasPlant && isWatered && !CheckForDone())
         {
             Destroy(currentPlant);
-            currentPlant = Instantiate(GetNextPlant(), plantSpot);
+            currentPlant = Instantiate(GetNextPlant(), plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
         }
 
         isWatered = false;
@@ -119,10 +117,6 @@ public class Soil : Interactor
 
                 case "WateringCan":
                     WaterSoil();
-                    break;
-
-                case "Seed":
-                    PlantSoil();
                     break;
 
                 default:

@@ -39,7 +39,7 @@ namespace Opsive.UltimateInventorySystem.Demo.CharacterControl
             movementRelativeCamera = new Vector3(movementRelativeCamera.x, 0, movementRelativeCamera.z).normalized;
 
             //CONVERT direction from local to world relative to camera
-            //m_CharacterController.SimpleMove((m_Character.Speed * movementRelativeCamera) + m_Gravity * Time.deltaTime);
+            m_CharacterController.SimpleMove((m_Character.Speed * movementRelativeCamera) + m_Gravity * Time.deltaTime);
         }
     }
 }
