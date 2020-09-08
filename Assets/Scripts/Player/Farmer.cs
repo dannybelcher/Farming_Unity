@@ -13,11 +13,8 @@ public class Farmer : MonoBehaviour
     public float interactionDist;
     public string currentItem;
 <<<<<<< HEAD
-<<<<<<< HEAD
 
     public ItemInfo currentItemInfo;
-=======
->>>>>>> parent of 626dd8cb... fix plantable objects
 =======
 >>>>>>> parent of 626dd8cb... fix plantable objects
     public int toolLevel;
