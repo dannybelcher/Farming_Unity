@@ -117,7 +117,7 @@ public class Soil : Interactor
                     TillSoil();
                     break;
 
-                case "Watering Can":
+                case "WateringCan":
                     WaterSoil();
                     break;
 
@@ -131,4 +131,3 @@ public class Soil : Interactor
         }
     }
 }
- 

@@ -1,5 +1,4 @@
-﻿using Opsive.UltimateInventorySystem.Core;
-using Opsive.UltimateInventorySystem.Core.DataStructures;
+﻿using Opsive.UltimateInventorySystem.Core.DataStructures;
 using Opsive.UltimateInventorySystem.Core.InventoryCollections;
 using UnityEngine;
 
@@ -14,6 +13,7 @@ public class Farmer : MonoBehaviour
     public string currentItem;
 
     public ItemInfo currentItemInfo;
+
     public int toolLevel;
     private void Start()
     {

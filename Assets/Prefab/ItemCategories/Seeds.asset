@@ -16,13 +16,12 @@ MonoBehaviour:
   m_ParentsData:
     m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemCategory,
       Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-    m_ValueHashes: 4c1e4f8eedcfa3275d5b8146e85a81467b588146
-    m_ValuePositions: 0000000004000000080000000c00000010000000
-    m_Values: 0300000003000000000000000100000002000000
+    m_ValueHashes: 4c1e4f8eedcfa3275d5b8146e85a8146
+    m_ValuePositions: 0000000004000000080000000c000000
+    m_Values: 02000000020000000000000001000000
     m_UnityObjects:
     - {fileID: 11400000, guid: 254f670d711d8054c83e81d0dacdf2d4, type: 2}
     - {fileID: 11400000, guid: 13976259e04ab2445b526cef37f694f9, type: 2}
-    - {fileID: 11400000, guid: d0e57aaae34c0cd4f80ff7fa57e120bd, type: 2}
     m_Version: 3.1
   m_ChildrenData:
     m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemCategory,
@@ -143,13 +142,6 @@ MonoBehaviour:
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a95fdf7a7d9cf9114
       m_ValuePositions: 000000000800000009000000090000000d0000000d0000001100000015000000
       m_Values: 546f6f6c5479706501010000002e5e37585365656453656564
-      m_UnityObjects: []
-      m_Version: 3.1
-    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Int32,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
-      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a424b280f861dc27b
-      m_ValuePositions: 00000000090000000a0000000a0000000e0000000e0000001200000016000000
-      m_Values: 546f6f6c4c6576656c010000000053671e810000000000000000
       m_UnityObjects: []
       m_Version: 3.1
   m_RequiredItemAttributes:

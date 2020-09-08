@@ -51,7 +51,7 @@ MonoBehaviour:
     m_ItemAmount:
       m_Amount: 0
       m_Item:
-        m_ID: 2072139289
+        m_ID: 169139998
         m_Name: 
         m_ItemDefinitionID: 0
         m_ItemDefinition: {fileID: 0}
@@ -259,7 +259,7 @@ MonoBehaviour:
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
     m_ValueHashes: d7e3edd6f5e48b2e1cb0e23c
     m_ValuePositions: 00000000080000000c000000
-    m_Values: 546f6f6c54797065000000006e616d65
+    m_Values: 546f6f6c5479706500000000546f6f6c
     m_UnityObjects:
     - {fileID: 4655461610971047855}
     m_Version: 3.1
