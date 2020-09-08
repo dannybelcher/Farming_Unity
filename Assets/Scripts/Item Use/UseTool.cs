@@ -22,21 +22,17 @@ public class UseTool : ItemObjectAction
 
         if (tool.Equals("Hoe"))
             toolTrigger = GameObject.FindGameObjectWithTag("HoeTrigger").GetComponent<Trigger>();
-        if (tool.Equals("WateringCan"))
+        else if (tool.Equals("WateringCan"))
             toolTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
-        if (tool.Equals("Axe"))
-            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();        
-        if (tool.Equals("Pickaxe"))
-            toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();        
-        if (tool.Equals("FishingRod"))
+        else if (tool.Equals("Axe"))
+            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();
+        else if (tool.Equals("Pickaxe"))
+            toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();
+        else if (tool.Equals("FishingRod"))
             toolTrigger = GameObject.FindGameObjectWithTag("FishingRodTrigger").GetComponent<Trigger>();
-
+        else
+            return;
         toolTrigger.Execute();
-    }
-    public string Tool
-    {
-        get => farmer.currentItem;
-        set => farmer.currentItem = value;
     }
     public int ToolLevel
     {

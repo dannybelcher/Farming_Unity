@@ -16,6 +16,13 @@ public class Farmer : MonoBehaviour
     {
         inventory = GetComponentInChildren<Inventory>();
     }
+    private void Update()
+    {
+        ItemSlotCollection equipped = (ItemSlotCollection)inventory.GetItemCollection("Equipped");
+
+        if(equipped.GetItemAtSlot(0) != null)
+        currentItem = equipped.GetItemAtSlot(0).name;
+    }
     public void RemoveItem(ItemInfo itemInfo)
     {
         ItemCollection equipped = inventory.GetItemCollection("Equipped");

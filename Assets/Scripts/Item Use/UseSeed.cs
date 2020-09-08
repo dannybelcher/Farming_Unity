@@ -26,7 +26,7 @@ public class UseSeed : ItemObjectAction
         {
             farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
 
-            Soil soil = (Soil) farmer.interactor;
+            Soil soil = (Soil)farmer.interactor;
 
             if (!soil.hasPlant && soil.isTilled)
             {
@@ -36,7 +36,7 @@ public class UseSeed : ItemObjectAction
                 toolTrigger.Execute();
             }
         }
-            farmer.plantGrowthCycle = null;
+        farmer.plantGrowthCycle = null;
     }
 
     public GameObject[] PlantGrowthCycle
