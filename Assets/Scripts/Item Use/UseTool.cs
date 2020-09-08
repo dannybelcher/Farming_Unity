@@ -1,7 +1,11 @@
-﻿using GameCreator.Core;
-using UnityEngine;
-using Opsive.UltimateInventorySystem.Core;
+﻿using Opsive.UltimateInventorySystem.Core;
 using Opsive.UltimateInventorySystem.ItemObjectActions;
+using System.Collections;
+using System.Collections.Generic;
+using GameCreator.Core;
+using UnityEngine;
+using System.Dynamic;
+using UnityEditor;
 
 public class UseTool : ItemObjectAction
 {
@@ -22,17 +26,21 @@ public class UseTool : ItemObjectAction
         if (tool.Equals("WateringCan"))
             toolTrigger = GameObject.FindGameObjectWithTag("WaterTrigger").GetComponent<Trigger>();
         if (tool.Equals("Axe"))
-            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();
+            toolTrigger = GameObject.FindGameObjectWithTag("AxeTrigger").GetComponent<Trigger>();        
         if (tool.Equals("Pickaxe"))
-            toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();
+            toolTrigger = GameObject.FindGameObjectWithTag("PickaxeTrigger").GetComponent<Trigger>();        
         if (tool.Equals("FishingRod"))
             toolTrigger = GameObject.FindGameObjectWithTag("FishingRodTrigger").GetComponent<Trigger>();
         if(tool.Equals("Seed"))
             toolTrigger = GameObject.FindGameObjectWithTag("SeedTrigger").GetComponent<Trigger>();
 
         toolTrigger.Execute();
+<<<<<<< HEAD
     } 
 
+=======
+    }
+>>>>>>> parent of 626dd8cb... fix plantable objects
     public string Tool
     {
         get => farmer.currentItem;
