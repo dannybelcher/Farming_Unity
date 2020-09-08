@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6485169243707545674}
   - component: {fileID: 5980376366741629040}
   - component: {fileID: 1492429883996065821}
+  - component: {fileID: 4655461610971047855}
   m_Layer: 0
   m_Name: SeedUsable
   m_TagString: Untagged
@@ -50,14 +51,14 @@ MonoBehaviour:
     m_ItemAmount:
       m_Amount: 0
       m_Item:
-        m_ID: 1096402378
+        m_ID: 2072139289
         m_Name: 
         m_ItemDefinitionID: 0
         m_ItemDefinition: {fileID: 0}
         m_ItemAttributeCollection:
           m_AttributeCollectionData: []
   m_Actions:
-  - m_ItemObjectAction: {fileID: 0}
+  - m_ItemObjectAction: {fileID: 4655461610971047855}
 --- !u!54 &6485169243707545674
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -245,7 +246,7 @@ MonoBehaviour:
     m_ValuePositions: 000000001000000014000000
     m_Values: 506c616e7447726f7774684379636c6500000000506c616e7447726f7774684379636c65
     m_UnityObjects:
-    - {fileID: 0}
+    - {fileID: 4655461610971047855}
     m_Version: 3.1
   - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeBinding`1[[Opsive.UltimateInventorySystem.Exchange.CurrencyAmounts,
       Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
@@ -260,7 +261,7 @@ MonoBehaviour:
     m_ValuePositions: 00000000080000000c000000
     m_Values: 546f6f6c54797065000000006e616d65
     m_UnityObjects:
-    - {fileID: 0}
+    - {fileID: 4655461610971047855}
     m_Version: 3.1
   - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeBinding`1[[System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
@@ -277,3 +278,15 @@ MonoBehaviour:
     m_UnityObjects: []
     m_Version: 3.1
   m_ItemCategory: {fileID: 11400000, guid: 7b679fb6e58596940bd16478c445d941, type: 2}
+--- !u!114 &4655461610971047855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6485169243707545675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a7ad37dfdcf8af42ae6e229ab2026e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
