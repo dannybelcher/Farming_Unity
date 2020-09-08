@@ -10,7 +10,10 @@ public class Farmer : MonoBehaviour
     public GameObject[] plantGrowthCycle;
 
     public float interactionDist;
+
     public string currentItem;
+    public string currentItemFull;
+
     public int toolLevel;
     private void Start()
     {
@@ -22,25 +25,25 @@ public class Farmer : MonoBehaviour
 
         if (equipped.GetItemAtSlot(0) != null)
         {
-            string itemName = equipped.GetItemAtSlot(0).name;
+            currentItemFull = equipped.GetItemAtSlot(0).name;
 
-            if (itemName.Contains("Hoe"))
+            if (currentItemFull.Contains("Hoe"))
             {
                 currentItem = "Hoe";
             }
-            if (itemName.Contains("Axe"))
+            if (currentItemFull.Contains("Axe"))
             {
                 currentItem = "Axe";
             }
-            if (itemName.Contains("Watering Can"))
+            if (currentItemFull.Contains("Watering Can"))
             {
                 currentItem = "WateringCan";
             }
-            if (itemName.Contains("Pickaxe"))
+            if (currentItemFull.Contains("Pickaxe"))
             {
                 currentItem = "Pickaxe";
             }
-            if (itemName.Contains("Seeds"))
+            if (currentItemFull.Contains("Seeds"))
             {
                 currentItem = "Seed";
             }
