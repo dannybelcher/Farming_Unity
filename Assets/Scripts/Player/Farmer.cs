@@ -14,6 +14,7 @@ public class Farmer : MonoBehaviour
     public string finalCrop;
     public bool multipleHarvests;
     public int plantsPerHarvest;
+    public int totalDays;
 
     public float interactionDist;
 

@@ -9,6 +9,7 @@ public class Soil : Interactor
     public GameObject[] plantGrowthCycle;
     public GameObject currentPlant;
     public string finalCrop;
+    public int totalDays;
 
     public Texture2D defaultTexture;
     public Texture2D tilledTexture;
@@ -24,7 +25,9 @@ public class Soil : Interactor
 
     public Transform plantSpot;
 
+    
     private int currentGrowthIndex;
+    private double totalSum;
     private void Start()
     {
         base.Start();
@@ -63,9 +66,11 @@ public class Soil : Interactor
             currentGrowthIndex = 0;
 
             this.plantGrowthCycle = farmer.plantGrowthCycle;
-            this.finalCrop = farmer.finalCrop;
             this.multipleHarvests = farmer.multipleHarvests;
             this.plantsPerHarvest = farmer.plantsPerHarvest;
+            
+            this.finalCrop = farmer.finalCrop;
+            this.totalDays = farmer.totalDays;
 
             currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
 
@@ -111,14 +116,13 @@ public class Soil : Interactor
             {
                 ResetSoil();
             }
-
-            Debug.Log(finalCrop + " | " + plantsPerHarvest);
         }
         //farmer.AddItem(finalCrop, 1);
     }
 
     private void ResetSoil()
     {
+        totalSum = 0;
         hasPlant = false;
         isDone = false;
         currentGrowthIndex = 0;
@@ -129,7 +133,18 @@ public class Soil : Interactor
     private void ResetPlant()
     {
         isDone = false;
-        currentGrowthIndex--;
+
+        currentGrowthIndex = (int) Math.Floor((double)currentGrowthIndex/2);
+        totalSum /= 2;
+
+
+        if (plantsPerHarvest > 1)
+            plantsPerHarvest--;
+        else
+            plantsPerHarvest = 1;
+        Debug.Log(plantsPerHarvest);
+
+        Destroy(currentPlant);
         currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
     }
 
@@ -137,7 +152,8 @@ public class Soil : Interactor
     {
         if (!CheckForDone())
         {
-            currentGrowthIndex++;
+            totalSum += (double) plantGrowthCycle.Length / totalDays;
+            currentGrowthIndex = (int) Math.Floor(totalSum);
         }
         return plantGrowthCycle[currentGrowthIndex];
     }

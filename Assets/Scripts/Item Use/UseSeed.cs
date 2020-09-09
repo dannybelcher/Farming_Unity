@@ -35,6 +35,11 @@ public class UseSeed : ItemObjectAction
     {
         get => farmer.plantsPerHarvest;
         set => farmer.plantsPerHarvest = value;
+    }      
+    public int TotalDays
+    {
+        get => farmer.totalDays;
+        set => farmer.totalDays = value;
     }   
     public bool MultipleHarvests
     {
