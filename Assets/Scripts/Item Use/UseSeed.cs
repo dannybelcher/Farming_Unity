@@ -9,7 +9,6 @@ using Opsive.UltimateInventorySystem.Core.DataStructures;
 
 public class UseSeed : ItemObjectAction
 {
-    public GameObject[] plantGrowthCycle;
     public Trigger toolTrigger;
     private Farmer farmer;
     private void Start()
@@ -26,5 +25,10 @@ public class UseSeed : ItemObjectAction
     {
         get => farmer.plantGrowthCycle;
         set => farmer.plantGrowthCycle = value;
+    }
+    public string FinalCrop
+    {
+        get => farmer.finalCrop;
+        set => farmer.finalCrop = value;
     }
 }

@@ -1,4 +1,5 @@
-﻿using Opsive.UltimateInventorySystem.Core.DataStructures;
+﻿using Opsive.UltimateInventorySystem.Core;
+using Opsive.UltimateInventorySystem.Core.DataStructures;
 using Opsive.UltimateInventorySystem.Core.InventoryCollections;
 using UnityEngine;
 
@@ -8,6 +9,7 @@ public class Farmer : MonoBehaviour
     public Inventory inventory;
 
     public GameObject[] plantGrowthCycle;
+    public string finalCrop;
 
     public float interactionDist;
 
@@ -43,6 +45,10 @@ public class Farmer : MonoBehaviour
             {
                 currentItem = "Pickaxe";
             }
+            if (currentItemFull.Contains("Scythe"))
+            {
+                currentItem = "Scythe";
+            }
             if (currentItemFull.Contains("Seeds"))
             {
                 currentItem = "Seed";
@@ -62,7 +68,15 @@ public class Farmer : MonoBehaviour
             equipped.RemoveItem(itemInfo);
         }
     }
+    public void AddItem(string itemName, int i)
+    {
+        var myItemDefinition = InventorySystemManager.GetItemDefinition(itemName);
+        var myItem = InventorySystemManager.CreateItem(myItemDefinition);
+        var myItemInfo = new Opsive.UltimateInventorySystem.Core.DataStructures.ItemInfo((1, myItem));
 
+        for (int j = 0; j < i; j++)
+            inventory.AddItem(myItemInfo);
+    }
     private void ResetValues()
     {
         plantGrowthCycle = null;

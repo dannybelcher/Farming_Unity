@@ -26,7 +26,7 @@ public class Breakable : Interactor
     public void Break()
     {
         Destroy(this.gameObject);
-        AddItem(this.item, itemAmount);
+        farmer.AddItem(this.item, itemAmount);
     }
     public bool CheckForBreak()
     {
@@ -35,15 +35,6 @@ public class Breakable : Interactor
             readyToBreak = true;
         }
         return readyToBreak;
-    }
-    public void AddItem(string itemName, int i)
-    {
-        var myItemDefinition = InventorySystemManager.GetItemDefinition(itemName);
-        var myItem = InventorySystemManager.CreateItem(myItemDefinition);
-        var myItemInfo = new Opsive.UltimateInventorySystem.Core.DataStructures.ItemInfo((1, myItem));
-
-        for (int j = 0; j < i; j++)
-            farmer.inventory.AddItem(myItemInfo);
     }
     public override void OnMouseDown()
     {

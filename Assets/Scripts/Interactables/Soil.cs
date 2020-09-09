@@ -8,6 +8,7 @@ public class Soil : Interactor
 {
     public GameObject[] plantGrowthCycle;
     public GameObject currentPlant;
+    public string finalCrop;
 
     public Texture2D defaultTexture;
     public Texture2D tilledTexture;
@@ -54,6 +55,7 @@ public class Soil : Interactor
             currentGrowthIndex = 0;
 
             this.plantGrowthCycle = farmer.plantGrowthCycle;
+            this.finalCrop = farmer.finalCrop;
             currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
 
             hasPlant = true;
@@ -61,10 +63,10 @@ public class Soil : Interactor
     }
     public void WaterSoil()
     {
-        if(!isWatered && isTilled)
+        if (!isWatered && isTilled)
         {
-        isWatered = true;
-        this.gameObject.GetComponent<Renderer>().material.mainTexture = wateredTexture;
+            isWatered = true;
+            this.gameObject.GetComponent<Renderer>().material.mainTexture = wateredTexture;
         }
     }
     public void GrowSoil()
@@ -86,9 +88,29 @@ public class Soil : Interactor
             gameObject.GetComponent<Renderer>().material.mainTexture = defaultTexture;
         }
     }
+    public void HarvestSoil()
+    {
+        if(CheckForDone())
+        {
+            Debug.Log(finalCrop);
+            ResetSoil();
+        }
+        //farmer.AddItem(finalCrop, 1);
+    }
+
+    private void ResetSoil()
+    {
+        hasPlant = false;
+        isDone = false;
+        currentGrowthIndex = 0;
+        plantGrowthCycle = null;
+        Destroy(currentPlant);
+        currentPlant = null;
+    }
+
     public GameObject GetNextPlant()
     {
-        if (!isDone)
+        if (!CheckForDone())
         {
             currentGrowthIndex++;
         }
@@ -117,6 +139,10 @@ public class Soil : Interactor
 
                 case "WateringCan":
                     WaterSoil();
+                    break;
+
+                case "Scythe":
+                    HarvestSoil();
                     break;
 
                 case "Seed":
