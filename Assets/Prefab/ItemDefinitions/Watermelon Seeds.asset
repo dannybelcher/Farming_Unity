@@ -68,9 +68,8 @@ MonoBehaviour:
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4abbc6d22cff986c99
       m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d000000
-      m_Values: 557361626c654974656d507265666162010000000081576298ffffffff00000000
-      m_UnityObjects:
-      - {fileID: 6485169243707545675, guid: 934fff8f997415e438f6737272452569, type: 3}
+      m_Values: 557361626c654974656d507265666162010000000081576298ffffffffffffffff
+      m_UnityObjects: []
       m_Version: 3.1
     - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[UnityEngine.GameObject[],
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
@@ -97,6 +96,20 @@ MonoBehaviour:
       m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a95fdf7a7d9cf9114
       m_ValuePositions: 00000000090000000a0000000a0000000e0000000e0000001200000012000000
       m_Values: 46696e616c43726f7001000000003f92fd4c
+      m_UnityObjects: []
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Boolean,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4adc72be8b204558f8
+      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001a000000
+      m_Values: 4d756c7469706c6548617276657374730100000000c4e338e10000
+      m_UnityObjects: []
+      m_Version: 3.1
+    - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeSystem.Attribute`1[[System.Int32,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+      m_ValueHashes: 0d00eb255b713f72086efd3934ebab2af446621ba8823c4a424b280f861dc27b
+      m_ValuePositions: 000000001000000011000000110000001500000015000000190000001d000000
+      m_Values: 506c616e7473506572486172766573740100000000b80228c00000000000000000
       m_UnityObjects: []
       m_Version: 3.1
   m_DefaultItem:

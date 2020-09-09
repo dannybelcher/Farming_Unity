@@ -51,7 +51,7 @@ MonoBehaviour:
     m_ItemAmount:
       m_Amount: 0
       m_Item:
-        m_ID: 3804299956
+        m_ID: 533375061
         m_Name: 
         m_ItemDefinitionID: 0
         m_ItemDefinition: {fileID: 0}
@@ -183,7 +183,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5f390e20fc20b684aa5840545c9b7fbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  plantGrowthCycle: []
   toolTrigger: {fileID: 0}
 --- !u!114 &1492429883996065821
 MonoBehaviour:
@@ -272,8 +271,24 @@ MonoBehaviour:
   - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeBinding`1[[System.String,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
     m_ValueHashes: d7e3edd6f5e48b2e1cb0e23c
-    m_ValuePositions: 000000000400000008000000
-    m_Values: 5479706500000000546f6f6c
+    m_ValuePositions: 00000000090000000d000000
+    m_Values: 46696e616c43726f700000000046696e616c43726f70
+    m_UnityObjects:
+    - {fileID: 6596424456671311961}
+    m_Version: 3.1
+  - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeBinding`1[[System.Boolean,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+    m_ValueHashes: d7e3edd6f5e48b2e1cb0e23c
+    m_ValuePositions: 000000001000000014000000
+    m_Values: 4d756c7469706c654861727665737473000000004d756c7469706c654861727665737473
+    m_UnityObjects:
+    - {fileID: 6596424456671311961}
+    m_Version: 3.1
+  - m_ObjectType: Opsive.UltimateInventorySystem.Core.AttributeBinding`1[[System.Int32,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+    m_ValueHashes: d7e3edd6f5e48b2e1cb0e23c
+    m_ValuePositions: 000000001000000014000000
+    m_Values: 506c616e74735065724861727665737400000000506c616e747350657248617276657374
     m_UnityObjects:
     - {fileID: 6596424456671311961}
     m_Version: 3.1

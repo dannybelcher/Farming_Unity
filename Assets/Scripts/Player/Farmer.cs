@@ -8,8 +8,12 @@ public class Farmer : MonoBehaviour
     public Interactor interactor;
     public Inventory inventory;
 
+
+    //current plant data
     public GameObject[] plantGrowthCycle;
     public string finalCrop;
+    public bool multipleHarvests;
+    public int plantsPerHarvest;
 
     public float interactionDist;
 
@@ -53,6 +57,11 @@ public class Farmer : MonoBehaviour
             {
                 currentItem = "Seed";
             }
+        }
+        else
+        {
+            currentItemFull = "";
+            currentItem = "";
         }
     }
     public void RemoveItem(ItemInfo itemInfo)

@@ -18,6 +18,9 @@ public class Soil : Interactor
     public bool isTilled;
     public bool isWatered;
     public bool isDone;
+    public bool multipleHarvests;
+
+    public int plantsPerHarvest;
 
     public Transform plantSpot;
 
@@ -46,6 +49,11 @@ public class Soil : Interactor
             isTilled = true;
             this.gameObject.GetComponent<Renderer>().material.mainTexture = tilledTexture;
         }
+        if (hasPlant)
+        {
+            ResetSoil();
+        }
+
     }
     public void PlantSoil()
     {
@@ -56,6 +64,9 @@ public class Soil : Interactor
 
             this.plantGrowthCycle = farmer.plantGrowthCycle;
             this.finalCrop = farmer.finalCrop;
+            this.multipleHarvests = farmer.multipleHarvests;
+            this.plantsPerHarvest = farmer.plantsPerHarvest;
+
             currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
 
             hasPlant = true;
@@ -92,8 +103,16 @@ public class Soil : Interactor
     {
         if(CheckForDone())
         {
-            Debug.Log(finalCrop);
-            ResetSoil();
+            if (multipleHarvests)
+            {
+                ResetPlant();
+            }
+            else
+            {
+                ResetSoil();
+            }
+
+            Debug.Log(finalCrop + " | " + plantsPerHarvest);
         }
         //farmer.AddItem(finalCrop, 1);
     }
@@ -106,6 +125,12 @@ public class Soil : Interactor
         plantGrowthCycle = null;
         Destroy(currentPlant);
         currentPlant = null;
+    }
+    private void ResetPlant()
+    {
+        isDone = false;
+        currentGrowthIndex--;
+        currentPlant = Instantiate(plantGrowthCycle[currentGrowthIndex], plantSpot.position, transform.rotation * Quaternion.Euler(-90f, 0f, 0f));
     }
 
     public GameObject GetNextPlant()
