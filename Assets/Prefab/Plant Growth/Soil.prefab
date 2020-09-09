@@ -144,9 +144,9 @@ MonoBehaviour:
   canBeOutlined: 0
   plantGrowthCycle: []
   currentPlant: {fileID: 0}
-  defaultTexture: {fileID: 2800000, guid: 3cf543484d2fb7347b203b934a632fa6, type: 3}
-  tilledTexture: {fileID: 2800000, guid: 1fd57c68df15cbc448deab29e94b20a5, type: 3}
-  wateredTexture: {fileID: 2800000, guid: 4ca95f5ac1444ed4ebe086994a2e3174, type: 3}
+  defaultTexture: {fileID: 2800000, guid: 023a7d6bc5fbf764f94d182c42369e61, type: 3}
+  tilledTexture: {fileID: 2800000, guid: 9239b0aca3d15c24ba96aa8c49a9e14b, type: 3}
+  wateredTexture: {fileID: 2800000, guid: b8eee4de541c3cc488e587e00a5585f5, type: 3}
   hasPlant: 0
   isTilled: 0
   isWatered: 0

@@ -15633,7 +15633,12 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Damageable
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 4159083598760350470}
+    - target: {fileID: 4727688957440848308, guid: ee59a6aff944f554f995e4a98988b05b,
+        type: 3}
+      propertyPath: m_CurrencyOwner
+      value: 
+      objectReference: {fileID: 6169636196979993140}
     - target: {fileID: 4956757199426841798, guid: ee59a6aff944f554f995e4a98988b05b,
         type: 3}
       propertyPath: m_MonitoredInventory
@@ -38489,6 +38494,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7726864447347626506, guid: c8ac7a43b64c91347a2c8237a812a91a,
+        type: 3}
+      propertyPath: defaultTexture
+      value: 
+      objectReference: {fileID: 2800000, guid: 023a7d6bc5fbf764f94d182c42369e61, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c8ac7a43b64c91347a2c8237a812a91a, type: 3}
 --- !u!4 &257786827 stripped
@@ -199000,6 +199010,7 @@ MonoBehaviour:
   plantGrowthCycle: []
   interactionDist: 0
   currentItem: 
+  currentItemFull: 
   toolLevel: 0
 --- !u!1001 &1316602109
 PrefabInstance:
