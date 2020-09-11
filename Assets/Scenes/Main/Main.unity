@@ -92330,6 +92330,7 @@ MonoBehaviour:
   toolType: []
   itemAmount: 4
   item: wood
+  exp: 0
 --- !u!23 &628653379
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -198658,6 +198659,7 @@ GameObject:
   - component: {fileID: 1316066492}
   - component: {fileID: 1316066491}
   - component: {fileID: 1316066496}
+  - component: {fileID: 1316066497}
   m_Layer: 2
   m_Name: Player
   m_TagString: Player
@@ -198857,6 +198859,46 @@ MonoBehaviour:
   currentItem: 
   currentItemFull: 
   toolLevel: 0
+  health: 0
+  stamina: 0
+  healthCurrent: 0
+  staminaCurrent: 0
+  farming: 0
+  farmingExp: 0
+  logging: 0
+  loggingExp: 0
+  mining: 0
+  miningExp: 0
+  fishing: 0
+  fishingExp: 0
+  attack: 0
+  defense: 0
+--- !u!114 &1316066497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1316066490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 509b9a9bd16164948852e3be5be86853, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  health: 0
+  stamina: 0
+  healthCurrent: 0
+  staminaCurrent: 0
+  farming: 0
+  farmingExp: 0
+  logging: 0
+  loggingExp: 0
+  mining: 0
+  miningExp: 0
+  fishing: 0
+  fishingExp: 0
+  attack: 0
+  defense: 0
 --- !u!1001 &1316602109
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -325533,6 +325575,7 @@ MonoBehaviour:
   toolType: []
   itemAmount: 2
   item: 
+  exp: 0
 --- !u!1 &7266060713052735527
 GameObject:
   m_ObjectHideFlags: 0

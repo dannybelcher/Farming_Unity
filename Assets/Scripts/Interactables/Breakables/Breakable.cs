@@ -11,6 +11,7 @@ public class Breakable : Interactor
     public List<string> toolType;
     public int itemAmount;
     public string item;
+    public int exp;
     private bool readyToBreak = false;
 
     public void Hit(int i)
@@ -27,6 +28,7 @@ public class Breakable : Interactor
     {
         Destroy(this.gameObject);
         farmer.AddItem(this.item, itemAmount);
+        farmer.loggingExp += exp;
     }
     public bool CheckForBreak()
     {
@@ -44,7 +46,10 @@ public class Breakable : Interactor
             {
                 if (farmer.toolLevel >= level)
                 {
-                    Hit(farmer.toolLevel);
+                    if (farmer.stamina > 0)
+                    {
+                        Hit(farmer.toolLevel);
+                    }
                 }
             }
         }

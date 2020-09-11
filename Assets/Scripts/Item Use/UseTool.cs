@@ -32,7 +32,12 @@ public class UseTool : ItemObjectAction
             toolTrigger = GameObject.FindGameObjectWithTag("FishingRodTrigger").GetComponent<Trigger>();
         else
             return;
-        toolTrigger.Execute();
+
+        if (farmer.stamina > 0)
+        {
+            farmer.stamina -= farmer.toolLevel * 2;
+            toolTrigger.Execute();
+        }
     }
     public int ToolLevel
     {
