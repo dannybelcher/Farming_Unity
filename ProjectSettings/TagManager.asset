@@ -14,6 +14,7 @@ TagManager:
   - SeedTrigger
   - Rock
   - Tree
+  - Blocker
   layers:
   - Default
   - TransparentFX

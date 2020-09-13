@@ -7,7 +7,7 @@ public class Farmer : MonoBehaviour
 {
     public Interactor interactor;
     public Inventory inventory;
-
+    public GameObject inputBlocker;
 
     //current plant data
     public GameObject[] plantGrowthCycle;

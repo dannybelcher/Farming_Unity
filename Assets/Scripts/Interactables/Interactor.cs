@@ -16,10 +16,6 @@ public abstract class Interactor : MonoBehaviour
         canBeOutlined = true;
 
     }
-    private void Update()
-    {
-        
-    }
     public void OnMouseOver()
     {
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist && canBeOutlined)

@@ -46,7 +46,7 @@ public class Breakable : Interactor
             {
                 if (farmer.toolLevel >= level)
                 {
-                    if (farmer.stamina > 0)
+                    if (farmer.staminaCurrent > 0)
                     {
                         Hit(farmer.toolLevel);
                     }
