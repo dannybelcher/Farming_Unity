@@ -28,7 +28,7 @@ public class Soil : Interactor
     
     private int currentGrowthIndex;
     private double totalSum;
-    private void Start()
+    private new void Start()
     {
         base.Start();
         hasPlant = false;
@@ -168,8 +168,10 @@ public class Soil : Interactor
         }
         return isDone;
     }
-    public override void OnMouseDown()
+    public new void OnMouseDown()
     {
+        base.OnMouseDown();
+
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
             switch (farmer.currentItem)

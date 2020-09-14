@@ -38,8 +38,10 @@ public class Breakable : Interactor
         }
         return readyToBreak;
     }
-    public override void OnMouseDown()
+    public new void OnMouseDown()
     {
+        base.OnMouseDown();
+
         if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
         {
             if (toolType.Contains(farmer.currentItem))

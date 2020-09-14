@@ -15,8 +15,10 @@ public class NPC : Interactor
         base.Start();
         giftsThisWeek = 0;
     }
-    public override void OnMouseDown()
+    public new void OnMouseDown()
     {
+        base.OnMouseDown();
+
         if (farmer.currentItemFull != null)
         {
             if (canReceiveGift && giftsThisWeek < 2)

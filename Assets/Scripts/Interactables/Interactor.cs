@@ -37,7 +37,13 @@ public abstract class Interactor : MonoBehaviour
 
         GetComponent<Renderer>().material.color = Color.white;
     }
-    public abstract void OnMouseDown();
+    public void OnMouseDown()
+    {
+        if (farmer.interactor != null)
+        {
+            farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
+        }
+    }
 
     //on mouse hover show info about item/tree/person
 }

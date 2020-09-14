@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using GameCreator.Characters;
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -24,6 +25,15 @@ public class StatDisplay : MonoBehaviour
         staminaDisplay.fillAmount = farmer.staminaCurrent / farmer.stamina;
         //staminaText.text = farmer.staminaCurrent.ToString();
         staminaDisplay.color = ColorFromGradient(staminaDisplay.fillAmount);
+
+        if (farmer.staminaCurrent <= 0)
+        {
+            farmer.gameObject.GetComponent<PlayerCharacter>().characterLocomotion.canRun = false;
+        }
+        else 
+        {
+            farmer.gameObject.GetComponent<PlayerCharacter>().characterLocomotion.canRun = true;
+        }
     }
     Color ColorFromGradient(float value)
     {

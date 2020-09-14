@@ -40,13 +40,7 @@ public class UseTool : ItemObjectAction
             farmer.staminaCurrent -= farmer.toolLevel * 2;
 
             if (farmer.staminaCurrent < 0) farmer.staminaCurrent = 0;
-
-            toolTrigger.Execute();
-
-            if (farmer.interactor != null)
-            {
-                farmer.transform.LookAt(new Vector3(farmer.interactor.transform.position.x, farmer.transform.position.y, farmer.interactor.transform.position.z));
-            }
+                toolTrigger.Execute();
         }
     }
     public int ToolLevel
