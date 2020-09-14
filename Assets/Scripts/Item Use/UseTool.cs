@@ -35,7 +35,7 @@ public class UseTool : ItemObjectAction
         else
             return;
 
-        if (farmer.staminaCurrent == 0 && !inputBlocker.activeInHierarchy)
+        if (farmer.staminaCurrent > 0 && !inputBlocker.activeInHierarchy)
         {
             farmer.staminaCurrent -= farmer.toolLevel * 2;
 
