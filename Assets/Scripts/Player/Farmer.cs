@@ -142,5 +142,6 @@ public class Farmer : MonoBehaviour
         fishing = CalculateLevel(farmingExp);
 
     }
+    
 }
 
