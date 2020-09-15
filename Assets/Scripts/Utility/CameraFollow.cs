@@ -32,7 +32,7 @@ public class CameraFollow : MonoBehaviour
 	void LateUpdate()
 	{
 		transform.position = target.position - offset * currentZoom;
-		transform.LookAt(target.position + Vector3.up * pitch);
+		transform.LookAt(target.position);
 
 		transform.RotateAround(target.position, Vector3.up, currentYaw);
 	}
