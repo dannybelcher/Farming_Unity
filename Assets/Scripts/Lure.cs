@@ -4,15 +4,14 @@ using UnityEngine;
 
 public class Lure : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    public bool inWater;
+    public bool hasFish;
+    private void OnTriggerEnter(Collider other)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        if (other.tag.Equals("Water"))
+        {
+            inWater = true;
+            this.GetComponent<Rigidbody>().isKinematic = true;
+        }
     }
 }

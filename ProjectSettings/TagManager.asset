@@ -15,6 +15,7 @@ TagManager:
   - Rock
   - Tree
   - Blocker
+  - Water
   layers:
   - Default
   - TransparentFX
