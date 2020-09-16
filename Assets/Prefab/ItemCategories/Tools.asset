@@ -34,15 +34,16 @@ MonoBehaviour:
   m_ElementsData:
     m_ObjectType: Opsive.Shared.Utility.ResizableArray`1[[Opsive.UltimateInventorySystem.Core.ItemDefinition,
       Opsive.UltimateInventorySystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
-    m_ValueHashes: 4c1e4f8ec233006407c1b58994c2b589e1ccb5896eceb589fbcfb589
-    m_ValuePositions: 0000000004000000080000000c000000100000001400000018000000
-    m_Values: 05000000050000000000000001000000020000000300000004000000
+    m_ValueHashes: 4c1e4f8ec233006407c1b58994c2b589e1ccb5896eceb589fbcfb58948c9b589
+    m_ValuePositions: 0000000004000000080000000c0000001000000014000000180000001c000000
+    m_Values: 0600000006000000000000000100000002000000030000000400000005000000
     m_UnityObjects:
     - {fileID: 11400000, guid: 6e158198a864cfd4ab8c503a78cbe209, type: 2}
     - {fileID: 11400000, guid: e47303316b77912499405d36edb0f18a, type: 2}
     - {fileID: 11400000, guid: 87443090e3030fa499258aa4a6cd2073, type: 2}
     - {fileID: 11400000, guid: d922a004180f51f4d95a40da0c65b4d3, type: 2}
     - {fileID: 11400000, guid: a9bb8178e230d7a4387ef213fbf85288, type: 2}
+    - {fileID: 11400000, guid: 4c3d6b06896e15f4e8c313f07140288f, type: 2}
     m_Version: 3.1
   m_IsAbstract: 0
   m_Color: {r: 0.37309602, g: 0.40325826, b: 0.1750101, a: 1}

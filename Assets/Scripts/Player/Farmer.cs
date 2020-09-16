@@ -82,6 +82,10 @@ public class Farmer : MonoBehaviour
             if (currentItemFull.Contains("Seeds"))
             {
                 currentItem = "Seed";
+            } 
+            if (currentItemFull.Contains("Fishing Rod"))
+            {
+                currentItem = "Fishing Rod";
             }
         }
         else

@@ -6,37 +6,45 @@ using UnityEngine.UI;
 
 public class Fishing : MonoBehaviour
 {
-    public float castDistance = 0f;
+    public Farmer farmer;
+
+    public float castDistanceModifier = 0f;
     public float castTime;
 
     public Image castBar;
-    bool goingUp = true;
-    void Start()
-    {
-        
-    }
 
-    // Update is called once per frame
+    public GameObject lure;
+
+    private bool goingUp = true;
+
     void Update()
     {
-        if (Input.GetMouseButton(1))
+        if (farmer.currentItem == "Fishing Rod")
         {
-            if (castDistance < 0)
-                goingUp = true;
-            if (castDistance > 1)
-                goingUp = false;
+            if (Input.GetMouseButton(0))
+            {
+                if (castDistanceModifier < 0)
+                    goingUp = true;
+                if (castDistanceModifier > 1)
+                    goingUp = false;
 
-            if(goingUp)
-                castDistance += castTime * Time.deltaTime;
-            else
-                castDistance -= castTime * Time.deltaTime;
+                if (goingUp)
+                    castDistanceModifier += castTime * Time.deltaTime;
+                else
+                    castDistanceModifier -= castTime * Time.deltaTime;
 
-            castBar.fillAmount = castDistance;
-        }
-        if (Input.GetMouseButtonUp(1))
-        {
+                castBar.fillAmount = castDistanceModifier;
+            }
+            if (Input.GetMouseButtonUp(0))
+            {
                 goingUp = true;
-            castDistance = 0f;
+
+                if(castDistanceModifier > 0)
+                lure = Instantiate(lure, farmer.transform.position + farmer.transform.forward * (5.0f * castDistanceModifier), farmer.transform.rotation);
+
+                castDistanceModifier = 0f;
+
+            }
         }
     }
 }
