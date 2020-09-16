@@ -12,6 +12,7 @@ public class Lure : MonoBehaviour
         {
             inWater = true;
             this.GetComponent<Rigidbody>().isKinematic = true;
+            hasFish = true;
         }
     }
 }
