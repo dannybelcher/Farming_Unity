@@ -14,7 +14,6 @@ public abstract class Interactor : MonoBehaviour
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
         canBeOutlined = true;
-
     }
     public void OnMouseOver()
     {
