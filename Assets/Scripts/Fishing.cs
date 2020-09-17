@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GameCreator.Characters;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -16,11 +17,16 @@ public class Fishing : MonoBehaviour
     public GameObject lureObj;
     private GameObject lureClone;
     private Lure lure;
+
     private bool goingUp = true;
+
+    public GameObject prompt;
+    private bool isFishing;
 
     private void Start()
     {
         castBar.SetActive(false);
+        isFishing = false;
     }
     void Update()
     {
@@ -28,48 +34,84 @@ public class Fishing : MonoBehaviour
         {
             if (lure == null)
             {
-                if (Input.GetMouseButton(0))
+                if (!isFishing)
                 {
-                    castBar.SetActive(true);
-
-                    if (castDistanceModifier < 0)
-                        goingUp = true;
-                    if (castDistanceModifier > 1)
-                        goingUp = false;
-
-                    if (goingUp)
-                        castDistanceModifier += castTime * Time.deltaTime;
-                    else
-                        castDistanceModifier -= castTime * Time.deltaTime;
-
-                    castBar.transform.GetChild(0).GetComponent<Image>().fillAmount = castDistanceModifier;
-                }
-                if (Input.GetMouseButtonUp(0))
-                {
-                    castBar.SetActive(false);
-
-                    goingUp = true;
-
-                    if (castDistanceModifier > 0)
+                    if (Input.GetMouseButton(0))
                     {
-                        lureClone = Instantiate(lureObj, farmer.transform.position + farmer.transform.forward * (5.0f * castDistanceModifier), farmer.transform.rotation);
-                        lure = lureClone.GetComponent<Lure>();
+                        farmer.inputBlocker.SetActive(true);
+
+                        farmer.GetComponent<PlayerCharacter>().characterLocomotion.runSpeed = 0;
+                        farmer.GetComponent<PlayerCharacter>().characterLocomotion.isControllable = false;
+
+                        castBar.SetActive(true);
+
+                        if (castDistanceModifier < 0)
+                            goingUp = true;
+                        if (castDistanceModifier > 1)
+                            goingUp = false;
+
+                        if (goingUp)
+                            castDistanceModifier += castTime * Time.deltaTime;
+                        else
+                            castDistanceModifier -= castTime * Time.deltaTime;
+
+                        castBar.transform.GetChild(0).GetComponent<Image>().fillAmount = castDistanceModifier;
                     }
-                    castDistanceModifier = 0f;
+                    if (Input.GetMouseButtonUp(0))
+                    {
+                        castBar.SetActive(false);
+
+                        goingUp = true;
+
+                        if (castDistanceModifier > 0)
+                        {
+                            lureClone = Instantiate(lureObj, farmer.transform.position + farmer.transform.forward * (5.0f * castDistanceModifier), farmer.transform.rotation);
+                            lure = lureClone.GetComponent<Lure>();
+                        }
+                        castDistanceModifier = 0f;
+                    }
                 }
             }
-            else 
+            else
             {
                 if (Input.GetMouseButtonDown(0))
-                { 
-                    //catch some fishies
+                {
+                    if (lure.hasFish)
+                    {
+                        isFishing = true;
+                        //activate fishingmenu
+                        prompt.SetActive(true);
+                        Time.timeScale = 0;
+                    }
                 }
                 if (Input.GetMouseButtonUp(0))
                 {
-                    Destroy(lureClone);
-                    lure = null;
+                    if (!isFishing)
+                    {
+                        ResetValues();
+                    }
                 }
             }
         }
+    }
+    public void TimeReset()
+    {
+        prompt.SetActive(false);
+        farmer.inputBlocker.SetActive(false);
+        Time.timeScale = 1;
+
+        isFishing = false;
+
+        ResetValues();
+    }
+    private void ResetValues()
+    {
+        Destroy(lureClone);
+        lure = null;
+
+        farmer.GetComponent<PlayerCharacter>().characterLocomotion.runSpeed = 4;
+        farmer.GetComponent<PlayerCharacter>().characterLocomotion.isControllable = true;
+
+        farmer.inputBlocker.SetActive(false);
     }
 }

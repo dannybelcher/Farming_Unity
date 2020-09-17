@@ -6,6 +6,8 @@ using UnityEngine;
 [Serializable]
 public class Soil : Interactor
 {
+    public List<string> toolType;
+
     public GameObject[] plantGrowthCycle;
     public GameObject currentPlant;
     public string finalCrop;
@@ -35,6 +37,11 @@ public class Soil : Interactor
         isTilled = false;
         isWatered = false;
         isDone = false;
+
+        toolType.Add("Hoe");
+        toolType.Add("Watering Can");
+        toolType.Add("Scythe");
+        toolType.Add("Seeds");
 
         this.gameObject.GetComponent<Renderer>().material.mainTexture = defaultTexture;
     }
@@ -119,7 +126,6 @@ public class Soil : Interactor
         }
         //farmer.AddItem(finalCrop, 1);
     }
-
     private void ResetSoil()
     {
         totalSum = 0;
@@ -170,30 +176,33 @@ public class Soil : Interactor
     }
     public new void OnMouseDown()
     {
-        base.OnMouseDown();
-
-        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
+        if (toolType.Contains(farmer.currentItem))
         {
-            switch (farmer.currentItem)
+            base.OnMouseDown();
+
+            if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
             {
-                case "Hoe":
-                    TillSoil();
-                    break;
+                switch (farmer.currentItem)
+                {
+                    case "Hoe":
+                        TillSoil();
+                        break;
 
-                case "WateringCan":
-                    WaterSoil();
-                    break;
+                    case "WateringCan":
+                        WaterSoil();
+                        break;
 
-                case "Scythe":
-                    HarvestSoil();
-                    break;
+                    case "Scythe":
+                        HarvestSoil();
+                        break;
 
-                case "Seed":
-                    PlantSoil();
-                    break;
+                    case "Seed":
+                        PlantSoil();
+                        break;
 
-                default:
-                    break;
+                    default:
+                        break;
+                }
             }
         }
     }

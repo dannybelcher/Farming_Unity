@@ -40,11 +40,11 @@ public class Breakable : Interactor
     }
     public new void OnMouseDown()
     {
-        base.OnMouseDown();
-
-        if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
+        if (toolType.Contains(farmer.currentItem))
         {
-            if (toolType.Contains(farmer.currentItem))
+            base.OnMouseDown();
+
+            if (Vector3.Distance(farmer.transform.position, this.transform.position) <= maxDist)
             {
                 if (farmer.toolLevel >= level)
                 {
