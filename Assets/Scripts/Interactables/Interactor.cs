@@ -9,7 +9,7 @@ public abstract class Interactor : MonoBehaviour
 {
     public Farmer farmer;
     public float maxDist = 2f;//UPGRADE DISTANCE
-    public bool canBeOutlined;
+    private bool canBeOutlined;
     public void Start()
     {
         farmer = GameObject.FindGameObjectWithTag("Player").GetComponent<Farmer>();
