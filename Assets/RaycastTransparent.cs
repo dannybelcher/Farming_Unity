@@ -8,6 +8,7 @@ public class RaycastTransparent : MonoBehaviour
 
     private void OnMouseOver()
     {
+        if(alpha > .5)
         alpha -= 1 * Time.deltaTime;
 
         GetComponent<Renderer>().material.SetFloat("_Mode", 2);
