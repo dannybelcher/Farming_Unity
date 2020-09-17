@@ -44,7 +44,6 @@ public class Farmer : MonoBehaviour
     public int attack;
     public int defense;
 
-    
     private void Start()
     {
         inventory = GetComponentInChildren<Inventory>();
