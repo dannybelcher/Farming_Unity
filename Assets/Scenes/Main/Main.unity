@@ -14960,8 +14960,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   layer: 0
   layerMask: 0
-  alpha: 0
-  maxTransparency: 0
 --- !u!1001 &89149844
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48642,6 +48640,27 @@ Transform:
   m_Father: {fileID: 1935694102}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &328119303 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1134997539092316, guid: 8adfb299be9e7f74c859e0c948e2f4c0,
+    type: 3}
+  m_PrefabInstance: {fileID: 1896311785}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &328119304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 328119303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a88fc5cb6d6d6554bb26cb792aa86b71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isActiveTarget: 0
+  alpha: 1
+  maxTransparency: 0
 --- !u!1 &328326800
 GameObject:
   m_ObjectHideFlags: 0
