@@ -48644,6 +48644,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   alpha: 1
+  maxTransparency: 0.2
 --- !u!1 &328326800
 GameObject:
   m_ObjectHideFlags: 0
@@ -237132,19 +237133,6 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 30, y: 0.43344823, z: 30.000004}
   m_Center: {x: -14.995285, y: 0.19393556, z: 15.126102}
---- !u!114 &1562435285
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1562435279}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9ae03225442e0f48a753194a21d5da5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  alpha: 1
 --- !u!1001 &1562488534
 PrefabInstance:
   m_ObjectHideFlags: 0

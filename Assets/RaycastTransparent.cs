@@ -5,10 +5,10 @@ using UnityEngine;
 public class RaycastTransparent : MonoBehaviour
 {
     public float alpha = 1.0f;
-
+    public float maxTransparency;
     private void OnMouseOver()
     {
-        if(alpha > .5)
+        if(alpha > maxTransparency)
         alpha -= 1 * Time.deltaTime;
 
         GetComponent<Renderer>().material.SetFloat("_Mode", 2);
