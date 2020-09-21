@@ -24,7 +24,7 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     {
         transform.Translate(horizontalSpeedMultiplier * speed, verticalSpeedMultiplier * speed, 0f);
 
-        if (currentObj.localPosition.y > fishingWindow.rect.height/2)
+        if (currentObj.localPosition.y > fishingWindow.rect.height / 2)
         {
             verticalSpeedMultiplier = Random.Range(-1f, 0f); // now start moving downward
         }
@@ -39,7 +39,7 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
             horizontalSpeedMultiplier = Random.Range(0f, 1f); // now start moving towards right
         }
 
-        if (currentObj.localPosition.x > fishingWindow.rect.width/2)
+        if (currentObj.localPosition.x > fishingWindow.rect.width / 2)
         {
             horizontalSpeedMultiplier = Random.Range(-1f, 0f); // now start moving towards left
         }
