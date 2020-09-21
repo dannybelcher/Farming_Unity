@@ -14,17 +14,20 @@ public class FishingGame : MonoBehaviour
 
     public int fishBar;
     public int maxFishBar;
+
+    public FishSprite fishSprite;
     private void Start()
     {
-        maxFishBar = 10;
+        fishSprite = GetComponentInChildren<FishSprite>();
+        maxFishBar = 5;
     }
     private void Update()
     {
-        if (timer > 0 && fishBar >= maxFishBar)
+        if (timer > 0 && fishSprite.bar >= maxFishBar)
         {
             caughtFish = true;
         }
-        else if (timer <= 0 && fishBar < maxFishBar)
+        else if (timer <= 0 && fishSprite.bar < maxFishBar)
         {
             caughtFish = false;
         }
@@ -38,7 +41,6 @@ public class FishingGame : MonoBehaviour
     private void OnEnable()
     {
         timer = 10.0f;
-        fishBar = 0;
         caughtFish = false;
 }
     public void Countdown()
