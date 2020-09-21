@@ -16,6 +16,7 @@ public class FishingGame : MonoBehaviour
     public int maxFishBar;
 
     public FishSprite fishSprite;
+    public bool endGame;
     private void Start()
     {
         fishSprite = GetComponentInChildren<FishSprite>();
@@ -23,29 +24,15 @@ public class FishingGame : MonoBehaviour
     }
     private void Update()
     {
-        if (timer > 0 && fishSprite.bar >= maxFishBar)
+        if (fishSprite.endGame)
         {
-            caughtFish = true;
-        }
-        else if (timer <= 0 && fishSprite.bar < maxFishBar)
-        {
-            caughtFish = false;
-        }
-        Countdown();
-
-        if (Input.GetKeyDown(KeyCode.X))
-        {
-            fishBar++;
+            caughtFish = fishSprite.caught;
+            this.endGame = true;
         }
     }
     private void OnEnable()
     {
-        timer = 10.0f;
+        endGame = false;
         caughtFish = false;
-}
-    public void Countdown()
-    {
-        if(timer > 0)
-            timer -= 3 * Time.deltaTime;
     }
 }

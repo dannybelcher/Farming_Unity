@@ -93,14 +93,10 @@ public class Fishing : MonoBehaviour
                 }
                 if (prompt.activeInHierarchy)
                 {
-                    if (prompt.GetComponent<FishingGame>().timer < 0)
+                    if (prompt.GetComponent<FishingGame>().endGame)
                     {
                         TimeReset();
-                    }
-                    else if (prompt.GetComponent<FishingGame>().caughtFish)
-                    {
-                        CatchFish();
-                        TimeReset();
+                        CatchFish(prompt.GetComponent<FishingGame>().caughtFish);
                     }
                 }
             }
@@ -127,9 +123,13 @@ public class Fishing : MonoBehaviour
 
         farmer.inputBlocker.SetActive(false);
     }
-    public void CatchFish()
+    public void CatchFish(bool b)
     {
         //todo catch fish generated in lure class
-        Debug.Log("caught fish");
+
+        if (b)
+        {
+            Debug.Log("caught fish");
+        }
     }
 }
