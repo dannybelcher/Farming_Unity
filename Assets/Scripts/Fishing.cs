@@ -79,9 +79,9 @@ public class Fishing : MonoBehaviour
                     if (lure.hasFish)
                     {
                         isFishing = true;
-                        //activate fishingmenu
                         prompt.SetActive(true);
-                        Time.timeScale = 0;
+                        farmer.GetComponent<Character>().characterLocomotion.isControllable = false;
+
                     }
                 }
                 if (Input.GetMouseButtonUp(0))
@@ -91,6 +91,18 @@ public class Fishing : MonoBehaviour
                         ResetValues();
                     }
                 }
+                if (prompt.activeInHierarchy)
+                {
+                    if (prompt.GetComponent<FishingGame>().timer < 0)
+                    {
+                        TimeReset();
+                    }
+                    else if (prompt.GetComponent<FishingGame>().caughtFish)
+                    {
+                        CatchFish();
+                        TimeReset();
+                    }
+                }
             }
         }
     }
@@ -98,7 +110,8 @@ public class Fishing : MonoBehaviour
     {
         prompt.SetActive(false);
         farmer.inputBlocker.SetActive(false);
-        Time.timeScale = 1;
+
+        farmer.GetComponent<Character>().characterLocomotion.isControllable = true;
 
         isFishing = false;
 
@@ -113,5 +126,10 @@ public class Fishing : MonoBehaviour
         farmer.GetComponent<PlayerCharacter>().characterLocomotion.isControllable = true;
 
         farmer.inputBlocker.SetActive(false);
+    }
+    public void CatchFish()
+    {
+        //todo catch fish generated in lure class
+        Debug.Log("caught fish");
     }
 }
