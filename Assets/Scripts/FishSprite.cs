@@ -31,26 +31,26 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     }
     void Update()
     {
-        //transform.Translate(horizontalSpeedMultiplier * speed, verticalSpeedMultiplier * speed, 0f);
+        transform.Translate(horizontalSpeedMultiplier * speed, verticalSpeedMultiplier * speed, 0f);
 
         if (currentObj.localPosition.y > fishingWindow.rect.height / 2)
         {
-            verticalSpeedMultiplier = Random.Range(0f, 0f); // now start moving downward
+            verticalSpeedMultiplier = Random.Range(-1f, 0f); // now start moving downward
         }
 
         if (currentObj.localPosition.y < -1 * (fishingWindow.rect.height / 2))
         {
-            verticalSpeedMultiplier = Random.Range(0f, 0f); // now start moving upward
+            verticalSpeedMultiplier = Random.Range(0f, 1f); // now start moving upward
         }
 
         if (currentObj.localPosition.x < -1 * (fishingWindow.rect.height / 2))
         {
-            horizontalSpeedMultiplier = Random.Range(0f, 0f); // now start moving towards right
+            horizontalSpeedMultiplier = Random.Range(0f, 1f); // now start moving towards right
         }
 
         if (currentObj.localPosition.x > fishingWindow.rect.width / 2)
         {
-            horizontalSpeedMultiplier = Random.Range(0f, 0f); // now start moving towards left
+            horizontalSpeedMultiplier = Random.Range(-1f, 0f); // now start moving towards left
         }
         if (mouseOver)
         {
