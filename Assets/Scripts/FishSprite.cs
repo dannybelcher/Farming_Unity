@@ -25,6 +25,7 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     {
         mouseOver = false;
         maxBar = 5f;
+        bar = maxBar / 2f;
         currentObj = gameObject.GetComponent<RectTransform>();
         fishingWindow = GameObject.Find("FishingMenu").GetComponent<RectTransform>();
     }
