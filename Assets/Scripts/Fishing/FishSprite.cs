@@ -21,6 +21,8 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     public bool caught;
     public bool endGame;
 
+    public Image sprite;
+
     void Start()
     {
         mouseOver = false;
@@ -46,11 +48,13 @@ public class FishSprite : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
         if (currentObj.localPosition.x < -1 * (fishingWindow.rect.height / 2))
         {
             horizontalSpeedMultiplier = Random.Range(0f, 1f); // now start moving towards right
+            sprite.transform.rotation = Quaternion.Euler(0, 0, 0);
         }
 
         if (currentObj.localPosition.x > fishingWindow.rect.width / 2)
         {
             horizontalSpeedMultiplier = Random.Range(-1f, 0f); // now start moving towards left
+            sprite.transform.rotation = Quaternion.Euler(0, 180, 0);
         }
         if (mouseOver)
         {
