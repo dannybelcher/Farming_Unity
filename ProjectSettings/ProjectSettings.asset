@@ -568,7 +568,7 @@ PlayerSettings:
   webGLThreadsSupport: 0
   webGLWasmStreaming: 0
   scriptingDefineSymbols:
-    1: TEXTMESH_PRO_PRESENT
+    1: TEXTMESH_PRO_PRESENT;MAPMAGIC2;MM_NATIVE
   platformArchitecture: {}
   scriptingBackend: {}
   il2cppCompilerConfiguration: {}
