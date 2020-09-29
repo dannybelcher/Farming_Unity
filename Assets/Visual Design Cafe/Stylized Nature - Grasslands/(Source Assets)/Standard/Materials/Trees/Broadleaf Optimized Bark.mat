@@ -8,14 +8,16 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Broadleaf Optimized Bark
-  m_Shader: {fileID: 4800000, guid: e7880cd94b256554e9f3986044a81153, type: 3}
-  m_ShaderKeywords: _BAKEDMASK_ON _COLOR_HSL _DEBUG_NONE _METALLICGLOSSMAP _NORMALMAP
-    _SURFACE_MAP_MASK _WIND_CONTROL_BAKED
+  m_Shader: {fileID: -6465566751694194690, guid: db254dbf1ec74594caf46df551e51f46,
+    type: 3}
+  m_ShaderKeywords: _BAKEDMASK_ON _COLOR_TINT _METALLICGLOSSMAP _NORMALMAP _SURFACE_MAP_MASK
+    _WIND_CONTROL_BAKED
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
+  m_CustomRenderQueue: 2000
+  stringTagMap:
+    RenderType: Opaque
   disabledShaderPasses: []
   m_SavedProperties:
     serializedVersion: 3
@@ -52,6 +54,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _GustNoise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: 63d4b4076779dd444ab9853b234ddc32, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -61,10 +67,6 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
-        m_Texture: {fileID: 2800000, guid: 8fc46b04ba05ddf45a25ad66815b2113, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MetallicGlossMap2:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -116,10 +118,6 @@ Material:
         m_Texture: {fileID: 2800000, guid: 156c5c844ac14b042b7dacdcfcd0981b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _tex3coord:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _texcoord:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -127,36 +125,40 @@ Material:
     m_Floats:
     - _AO: 2.4
     - _ASEOutlineWidth: 0.1
+    - _AlphaCutoff: 0.5
+    - _AlphaCutoffEnable: 0
+    - _AlphaDstBlend: 0
+    - _AlphaSrcBlend: 1
     - _AmbientOcclusion: 0
     - _BakedMask: 1
     - _BaseLight: 0.35
+    - _BlendMode: 0
     - _BumpScale: 0.811
     - _ColorVariationSpread: 0.2
+    - _CullMode: 2
+    - _CullModeForward: 2
     - _Cutoff: 0.3
-    - _DEBUG: 3
     - _DetailNormalMapScale: 1
+    - _DoubleSidedEnable: 0
+    - _DoubleSidedNormalMode: 2
     - _DstBlend: 0
     - _FlatLighting: 0
     - _GlossMapScale: 1
-    - _Glossiness: 0.15
-    - _Glossiness2: 0.15
+    - _Glossiness: 0.157
     - _GlossyReflections: 1
     - _GradientBrightness: 1
     - _Hue: 0
     - _Lightness: 0
-    - _METALLICGLOSSMAP: 0
-    - _METALLICGLOSSMAP2: 0
-    - _METALLICGLOSSMAP3: 0
     - _MaxWindStrength: 0.1164738
     - _Metallic: 0
-    - _Metallic2: 0
     - _Mode: 0
-    - _ObjectHeight: 0.5
-    - _ObjectRadius: 0.5
-    - _OcclusionProbesIndirect: 1
-    - _OcclusionProbesStrength: 0.7058824
+    - _ObjectHeight: 20
+    - _ObjectRadius: 6
     - _OcclusionStrength: 1
     - _Parallax: 0.02
+    - _ReceivesSSR: 0
+    - _RenderQueueType: 1
+    - _RequireSplitLighting: 0
     - _Saturation: 0
     - _Shininess: 0.078125
     - _Smoothness: 0
@@ -164,31 +166,49 @@ Material:
     - _SpecularHighlights: 1
     - _SquashAmount: 1
     - _SrcBlend: 1
+    - _StencilRef: 0
+    - _StencilRefDepth: 0
+    - _StencilRefDistortionVec: 64
+    - _StencilRefGBuffer: 2
+    - _StencilRefMV: 128
+    - _StencilWriteMask: 3
+    - _StencilWriteMaskDepth: 32
+    - _StencilWriteMaskDistortionVec: 64
+    - _StencilWriteMaskGBuffer: 3
+    - _StencilWriteMaskMV: 128
     - _StiffnessVariation: 0
+    - _SurfaceType: 0
     - _TransAmbient: 0.858
     - _TransDirect: 1
     - _TransNormalDistortion: 0.242
     - _TransScattering: 26.4
     - _TransShadow: 0.887
     - _Translucency: 10.8
+    - _TransparentBackfaceEnable: 1
+    - _TransparentCullMode: 2
+    - _TransparentSortPriority: 0
     - _TurbulenceStrength: 1
     - _UVSec: 0
     - _UseLegacyVertexColors: 0
+    - _UseShadowThreshold: 0
     - _UseSpeedTreeWind: 0
     - _VertexNormalStrength: 1
     - _WIND_CONTROL: 0
     - _WindAmplitudeMultiplier: 1
     - _WindStrength: 1
     - _WindVariation: 0.3
+    - _ZTestDepthEqualForOpaque: 4
+    - _ZTestGBuffer: 4
+    - _ZTestTransparent: 4
     - _ZWrite: 1
     - __dirty: 0
     m_Colors:
     - _ASEOutlineColor: {r: 0, g: 0, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _Color0: {r: 0.49803907, g: 0.49803907, b: 0.49803907, a: 0}
+    - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _GlossRemap: {r: 0, g: 1, b: 0, a: 0}
-    - _GlossRemap2: {r: 0, g: 1, b: 0, a: 0}
     - _HSL: {r: 0, g: 0, b: 0, a: 0}
     - _HSLVariation: {r: 0, g: 0, b: 0, a: 0}
     - _HueVariation: {r: 1, g: 0.5, b: 0, a: 0.184}

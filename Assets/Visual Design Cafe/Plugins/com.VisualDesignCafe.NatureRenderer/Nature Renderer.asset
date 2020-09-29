@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _displayName: Nature Renderer
   _version:
-    _bundleIdentifier: com.VisualDesignCafe.NatureRenderer
+    _bundleIdentifier: com.VisualDesignCafe.NatureRenderer-URP
     _versionNumber: 1.2.0
     _buildNumber: 39
   _downloadInBackground: 1
