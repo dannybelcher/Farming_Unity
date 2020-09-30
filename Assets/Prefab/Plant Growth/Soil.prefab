@@ -148,7 +148,7 @@ MonoBehaviour:
   totalDays: 0
   defaultTexture: {fileID: 2800000, guid: a42cd62f3c2eebb47b0132c8c661b27e, type: 3}
   tilledTexture: {fileID: 2800000, guid: 28bacb3edf01fc6418b08ca329112e31, type: 3}
-  wateredTexture: {fileID: 2800000, guid: a42cd62f3c2eebb47b0132c8c661b27e, type: 3}
+  wateredTexture: {fileID: 2800000, guid: d128345017579884f86e29adf0866452, type: 3}
   hasPlant: 0
   isTilled: 0
   isWatered: 0

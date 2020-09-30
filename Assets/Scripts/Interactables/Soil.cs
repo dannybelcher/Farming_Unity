@@ -39,7 +39,7 @@ public class Soil : Interactor
         isDone = false;
 
         toolType.Add("Hoe");
-        toolType.Add("Watering Can");
+        toolType.Add("WateringCan");
         toolType.Add("Scythe");
         toolType.Add("Seeds");
 
