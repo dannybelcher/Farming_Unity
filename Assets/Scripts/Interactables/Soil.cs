@@ -88,6 +88,7 @@ public class Soil : Interactor
     {
         if (!isWatered && isTilled)
         {
+            Debug.Log(this.gameObject.GetComponent<Renderer>().material.mainTexture);
             isWatered = true;
             this.gameObject.GetComponent<Renderer>().material.mainTexture = wateredTexture;
         }

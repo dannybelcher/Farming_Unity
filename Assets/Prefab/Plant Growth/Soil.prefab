@@ -141,16 +141,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   farmer: {fileID: 0}
   maxDist: 2
-  canBeOutlined: 0
+  toolType: []
   plantGrowthCycle: []
   currentPlant: {fileID: 0}
-  defaultTexture: {fileID: 2800000, guid: 023a7d6bc5fbf764f94d182c42369e61, type: 3}
-  tilledTexture: {fileID: 2800000, guid: 9239b0aca3d15c24ba96aa8c49a9e14b, type: 3}
-  wateredTexture: {fileID: 2800000, guid: b8eee4de541c3cc488e587e00a5585f5, type: 3}
+  finalCrop: 
+  totalDays: 0
+  defaultTexture: {fileID: 2800000, guid: a42cd62f3c2eebb47b0132c8c661b27e, type: 3}
+  tilledTexture: {fileID: 2800000, guid: 28bacb3edf01fc6418b08ca329112e31, type: 3}
+  wateredTexture: {fileID: 2800000, guid: a42cd62f3c2eebb47b0132c8c661b27e, type: 3}
   hasPlant: 0
   isTilled: 0
   isWatered: 0
   isDone: 0
+  multipleHarvests: 0
+  plantsPerHarvest: 0
   plantSpot: {fileID: 2875132087739192274}
 --- !u!114 &823612601568429161
 MonoBehaviour:
