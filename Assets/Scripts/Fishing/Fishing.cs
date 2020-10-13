@@ -126,7 +126,6 @@ public class Fishing : MonoBehaviour
         farmer.GetComponent<PlayerCharacter>().characterLocomotion.isControllable = true;
 
         farmer.inputBlocker.SetActive(false);
-        Debug.Log("ResetValues");
     }
     public void CatchFish(bool b)
     {
