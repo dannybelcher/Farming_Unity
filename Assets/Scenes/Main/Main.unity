@@ -5428,7 +5428,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46514c058fcc4d24a1c803bac238c6f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ItemHotbar: {fileID: 0}
+  m_ItemHotbar: {fileID: 5468546986897216015}
 --- !u!114 &1048791482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6973,7 +6973,7 @@ MonoBehaviour:
     gravity: -9.81
     maxFallSpeed: -100
     canRun: 1
-    canJump: 1
+    canJump: 0
     jumpForce: 6
     jumpTimes: 1
     timeBetweenJumps: 0.5
@@ -8574,7 +8574,6 @@ GameObject:
   - component: {fileID: 1528565535}
   - component: {fileID: 1528565534}
   - component: {fileID: 1528565537}
-  - component: {fileID: 1528565538}
   - component: {fileID: 1528565536}
   m_Layer: 0
   m_Name: Game
@@ -8681,10 +8680,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1528565529}
   m_Enabled: 0
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1f78c5c8b0ec74236b68d5d4b3ecea58, type: 3}
+  m_Script: {fileID: 11500000, guid: f23fc4dc7602f496b888f9d92118038b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  trigger: {fileID: 1528565538}
+  trigger: {fileID: 0}
+  keyCode: 32
 --- !u!114 &1528565537
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -8698,28 +8698,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   trigger: {fileID: 0}
---- !u!114 &1528565538
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1528565529}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4ae039d3d50d64815846459174f0f2d7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  igniters:
-    keys: ffffffff
-    values:
-    - {fileID: 1528565536}
-  items:
-  - option: 1
-    conditions: {fileID: 0}
-    actions: {fileID: 1709756444}
-  minDistance: 0
-  minDistanceToPlayer: 5
 --- !u!1 &1563042180
 GameObject:
   m_ObjectHideFlags: 0
@@ -9380,7 +9358,6 @@ GameObject:
   - component: {fileID: 1709756441}
   - component: {fileID: 1709756444}
   - component: {fileID: 1709756443}
-  - component: {fileID: 1709756442}
   m_Layer: 0
   m_Name: Actions (1)
   m_TagString: Untagged
@@ -9402,62 +9379,6 @@ Transform:
   m_Father: {fileID: 1528565532}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1709756442
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709756440}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 48d7be1b910bc48cda9cb586c1cdce91, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  isExpanded: 1
-  character:
-    target: 0
-    character: {fileID: 0}
-    local:
-      allowTypesMask: 512
-      name: 
-      targetType: 2
-      targetObject: {fileID: 0}
-    global:
-      allowTypesMask: 512
-      name: 
-    list:
-      targetType: 3
-      targetObject: {fileID: 0}
-      select: 1
-      index: 0
-    eventChangeVariable:
-      m_PersistentCalls:
-        m_Calls: []
-  action: 1
-  layer: 0
-  avatarMask: {fileID: 0}
-  state: 0
-  stateAsset: {fileID: 0}
-  stateClip: {fileID: 0}
-  weight: 1
-  transitionTime: 0.25
-  speed:
-    optionIndex: 0
-    value: 1
-    global:
-      allowTypesMask: 4
-      name: 
-    local:
-      allowTypesMask: 4
-      name: 
-      targetType: 2
-      targetObject: {fileID: 0}
-    list:
-      targetType: 3
-      targetObject: {fileID: 0}
-      select: 1
-      index: 0
 --- !u!114 &1709756443
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -9470,8 +9391,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6d5a50368374438dbff3af09a8fefb7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  actions:
-  - {fileID: 1709756442}
+  actions: []
   executingIndex: -1
   isExecuting: 0
 --- !u!114 &1709756444
@@ -10936,7 +10856,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  m_ButtonName: Jump
+  m_ButtonName: 
   m_KeyCode: 105
 --- !u!114 &2086124518
 MonoBehaviour:
